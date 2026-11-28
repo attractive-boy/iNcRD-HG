@@ -1,0 +1,35 @@
+{
+  "objective": "Fuse the previously fixed profile and entity-masked neural branches for both cold-start directions and both metric groups.",
+  "declared_before_neural_test_evaluation": true,
+  "previous_profile_test_results_known": true,
+  "neural_test_results_known": false,
+  "execution": "CPU fusion and neural-head inference; frozen encoder states were precomputed from training-only graphs.",
+  "classification_sources": [
+    "qemf",
+    "coldmask (drug only)",
+    "profile_auc",
+    "neural_auc"
+  ],
+  "ranking_sources": [
+    "qemf",
+    "coldmask (drug only)",
+    "profile_ndcg10",
+    "neural_ndcg10 (RNA) / neural_ndcg30 (drug)"
+  ],
+  "fusion_weights": "All nonnegative simplex combinations in increments of 0.25; exact validation ties prefer fewer branches and frozen baselines.",
+  "classification_normalization": "Global validation-only mean/SD, reused on test.",
+  "ranking_normalization": [
+    "global validation-only mean/SD",
+    "per-query candidate-score mean/SD without labels"
+  ],
+  "classification_selection": "validation AUC",
+  "ranking_selection": "RNA validation NDCG@10; drug validation NDCG@30; if no eligible validation entities, use NDCG@10 then AUC.",
+  "drug_manuscript_matched_ranking": "Also report the AUC-selected classification recipe on the original >30-positive cohort.",
+  "eligibility": "RNA >10 positives; drugs >30 positives; all opposite-type candidates, stable ID tie rule.",
+  "interpretation": "Exploratory on historically observed folds; no test labels participate in final fusion selection. Independent regrouping required for confirmatory claims.",
+  "source_code_sha256": {
+    "final_fusion.py": "d78a1d7690d40d8b37a0a367e1e927e16d36243f1628cc294153ff174b362ebe",
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "neural_cold.py": "17ccadd322e1113e4f54f2c4d854f009c5160d1fb32414dedb90d6285be4adfa"
+  }
+}

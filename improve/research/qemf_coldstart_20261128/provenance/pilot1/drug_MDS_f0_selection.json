@@ -1,0 +1,52 @@
+{
+  "kind": "drug",
+  "dataset": "MDS",
+  "fold": 0,
+  "split_sha256": "d4d04df314d738c027f2f0cf43a5b4253d6caf17c44ee8e3d66936dfd4de67ee",
+  "baseline_validation": {
+    "auc": 0.6505974573607424,
+    "ap": 0.47655305539666315,
+    "ndcg10": 0.213665915044009,
+    "ndcg30": 0.2490245392300263
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "beta": 0
+      },
+      "validation": {
+        "auc": 0.6505974573607424,
+        "ap": 0.47655305539666315,
+        "ndcg10": 0.213665915044009,
+        "ndcg30": 0.2490245392300263
+      },
+      "baseline_mean": 7.828223175895862,
+      "baseline_scale": 3.7140708386696435
+    },
+    "ndcg10": {
+      "config": {
+        "view": "raw",
+        "family": "rbf",
+        "gamma": 0.5,
+        "ridge": 1,
+        "popularity_power": 0.5,
+        "ease_weight": 0,
+        "ease_penalty": 10,
+        "beta": 1
+      },
+      "validation": {
+        "auc": 0.5471123297210254,
+        "ap": 0.4137521313388732,
+        "ndcg10": 0.2450203756148027,
+        "ndcg30": 0.25153704264019733
+      },
+      "baseline_mean": 7.828223175895862,
+      "baseline_scale": 3.7140708386696435,
+      "profile_mean": 0.013395324440691032,
+      "profile_scale": 0.01103357555533341
+    }
+  },
+  "configurations_evaluated": 330,
+  "seconds": 16.417141117155552,
+  "test_labels_read": false
+}

@@ -1,0 +1,139 @@
+{
+  "kind": "drug",
+  "dataset": "MiDrug",
+  "fold": 3,
+  "split_sha256": "826a5ef17fcd2df991ad0f925b6584137a1e1d51b8f21ba36aa34eb4343713c9",
+  "baseline_validation": {
+    "auc": 0.8150242492504075,
+    "ap": 0.6350880326986039,
+    "ndcg10": 0.2860880797391504,
+    "ndcg30": 0.7864602340152069
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.8150242492504075,
+      "ap": 0.6350880326986039,
+      "ndcg10": 0.2860880797391504,
+      "ndcg30": 0.7864602340152069
+    },
+    "coldmask": {
+      "auc": 0.9014986705342035,
+      "ap": 0.713514982574115,
+      "ndcg10": 0.41371726679099724,
+      "ndcg30": 0.8714036160497783
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "centered",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 10,
+        "intercept": true,
+        "source": "attributes",
+        "popularity_power": 0.5,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 0.25,
+        "expert": "coldmask"
+      },
+      "validation": {
+        "auc": 0.9098920484059267,
+        "ap": 0.7454225030477262,
+        "ndcg10": 0.4641697784944133,
+        "ndcg30": 0.8013815509770219
+      },
+      "baseline_mean": -2.2379800959846072,
+      "baseline_scale": 1.6845860101452281,
+      "profile_mean": 0.030743841898279153,
+      "profile_scale": 0.012372839231863893
+    },
+    "ndcg10": {
+      "config": {
+        "view": "centered",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 10,
+        "intercept": true,
+        "source": "attributes",
+        "popularity_power": 0.5,
+        "ease_weight": 0.5,
+        "ease_penalty": 10,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 0.25,
+        "expert": "coldmask"
+      },
+      "validation": {
+        "auc": 0.9087194441444361,
+        "ap": 0.7436202272851813,
+        "ndcg10": 0.4813908467418596,
+        "ndcg30": 0.7802335374887583
+      },
+      "baseline_mean": -2.2379800959846072,
+      "baseline_scale": 1.6845860101452281,
+      "profile_mean": 0.02372687720229484,
+      "profile_scale": 0.009837555662900567
+    }
+  },
+  "configurations_evaluated": 6084,
+  "seconds": 32.44108381122351,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 6.103515625e-05
+        },
+        {
+          "entity": 116,
+          "absolute_error": 2.1457672119140625e-06
+        },
+        {
+          "entity": 215,
+          "absolute_error": 2.384185791015625e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 4047,
+      "test_labels_read": false
+    },
+    "coldmask": {
+      "expert": "coldmask",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 5.340576171875e-05
+        },
+        {
+          "entity": 116,
+          "absolute_error": 1.1920928955078125e-06
+        },
+        {
+          "entity": 215,
+          "absolute_error": 7.152557373046875e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 4047,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "a86d0bf53eda1c9122a553748cdf83a6b65ffbaca418143fe0ad1824937fc2e2",
+    "coldmask": "c16559837909bf2141afbc0da8d756dc2041aac69de49337ca84f73a15c33b8a"
+  },
+  "selected_validation_replay_verified": true
+}

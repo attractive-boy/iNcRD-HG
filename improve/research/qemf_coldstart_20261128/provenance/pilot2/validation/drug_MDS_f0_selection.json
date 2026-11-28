@@ -1,0 +1,80 @@
+{
+  "kind": "drug",
+  "dataset": "MDS",
+  "fold": 0,
+  "split_sha256": "d4d04df314d738c027f2f0cf43a5b4253d6caf17c44ee8e3d66936dfd4de67ee",
+  "baseline_validation": {
+    "auc": 0.6505974573607424,
+    "ap": 0.47655305539666315,
+    "ndcg10": 0.213665915044009,
+    "ndcg30": 0.2490245392300263
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "beta": 0
+      },
+      "validation": {
+        "auc": 0.6505974573607424,
+        "ap": 0.47655305539666315,
+        "ndcg10": 0.213665915044009,
+        "ndcg30": 0.2490245392300263
+      },
+      "baseline_mean": 7.828223175895862,
+      "baseline_scale": 3.7140708386696435
+    },
+    "ndcg10": {
+      "config": {
+        "view": "centered",
+        "family": "cosine",
+        "gamma": 1,
+        "ridge": 1,
+        "intercept": true,
+        "source": "entity_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "beta": 1
+      },
+      "validation": {
+        "auc": 0.5292006982828239,
+        "ap": 0.4303496326151066,
+        "ndcg10": 0.3584782580009248,
+        "ndcg30": 0.3277506198115867
+      },
+      "baseline_mean": 7.828223175895862,
+      "baseline_scale": 3.7140708386696435,
+      "profile_mean": 0.06273048392035997,
+      "profile_scale": 0.08321503625235846
+    }
+  },
+  "configurations_evaluated": 748,
+  "seconds": 6.444437215104699,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "physical_deletion_comparisons": [
+      {
+        "entity": 0,
+        "absolute_error": 2.288818359375e-05
+      },
+      {
+        "entity": 72,
+        "absolute_error": 1.1444091796875e-05
+      },
+      {
+        "entity": 139,
+        "absolute_error": 9.5367431640625e-06
+      }
+    ],
+    "tolerance": 0.0003,
+    "absent_entity_states_equal_unmodified_encoder": true,
+    "graph_target_edges": 3703,
+    "test_labels_read": false
+  },
+  "source_sha256": "54ee416e5e010961d1732d327b21499b8256173b3a8e34874ce902ee1fa70137",
+  "implementation_sha256": {
+    "profile_transfer.py": "54ee416e5e010961d1732d327b21499b8256173b3a8e34874ce902ee1fa70137",
+    "entity_masking.py": "d7b86a70c9b3e29e133ffd1b5718e53c61642099bde1764538f47e2465f3ec33"
+  },
+  "selected_validation_replay_verified": true
+}

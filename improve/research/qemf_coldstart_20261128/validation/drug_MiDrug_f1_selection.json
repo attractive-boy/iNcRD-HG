@@ -1,0 +1,139 @@
+{
+  "kind": "drug",
+  "dataset": "MiDrug",
+  "fold": 1,
+  "split_sha256": "b37abaf93570b23044ecf735df35e3868fc7f03167b22524fd008fafb88c6ccb",
+  "baseline_validation": {
+    "auc": 0.7992578414332754,
+    "ap": 0.657445079600816,
+    "ndcg10": 0.5183490994246169,
+    "ndcg30": 0.4012242214953602
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.7992578414332754,
+      "ap": 0.657445079600816,
+      "ndcg10": 0.5183490994246169,
+      "ndcg30": 0.4012242214953602
+    },
+    "coldmask": {
+      "auc": 0.8735690346805126,
+      "ap": 0.7402562357192088,
+      "ndcg10": 0.5286494988295325,
+      "ndcg30": 0.44574386735688964
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "centered",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 10,
+        "intercept": true,
+        "source": "entity_gnn",
+        "popularity_power": 0,
+        "ease_weight": 0.5,
+        "ease_penalty": 10,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 0.9,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.8948598919029914,
+        "ap": 0.7789892898556124,
+        "ndcg10": 0.5554619837576371,
+        "ndcg30": 0.44359455230799777
+      },
+      "baseline_mean": -0.8656137791397707,
+      "baseline_scale": 2.203747494894258,
+      "profile_mean": 0.05398853383686656,
+      "profile_scale": 0.0725819007874522
+    },
+    "ndcg10": {
+      "config": {
+        "view": "centered",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 10,
+        "intercept": true,
+        "source": "coldmask_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "candidate_smoothing": "none",
+        "candidate_weight": 0,
+        "beta": 0.25,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.8516856239778818,
+        "ap": 0.7293619722987701,
+        "ndcg10": 0.6651833314079959,
+        "ndcg30": 0.465375880879197
+      },
+      "baseline_mean": -0.8656137791397707,
+      "baseline_scale": 2.203747494894258,
+      "profile_mean": 0.07908224372874408,
+      "profile_scale": 0.11854962127247208
+    }
+  },
+  "configurations_evaluated": 5364,
+  "seconds": 33.316692316904664,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 1,
+          "absolute_error": 0.0001068115234375
+        },
+        {
+          "entity": 126,
+          "absolute_error": 1.1920928955078125e-07
+        },
+        {
+          "entity": 215,
+          "absolute_error": 2.980232238769531e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3767,
+      "test_labels_read": false
+    },
+    "coldmask": {
+      "expert": "coldmask",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 1,
+          "absolute_error": 6.103515625e-05
+        },
+        {
+          "entity": 126,
+          "absolute_error": 4.76837158203125e-07
+        },
+        {
+          "entity": 215,
+          "absolute_error": 4.76837158203125e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3767,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "ef59d8aeb33f0daacba5e0792579e1edaf608345bccf5a735ef8ee144af605e5",
+    "coldmask": "01c6c686606824a0227427909cc2aba52b3c2a3f7bcc81d6e3e2bf19da920b2d"
+  },
+  "selected_validation_replay_verified": true
+}

@@ -1,0 +1,139 @@
+{
+  "kind": "drug",
+  "dataset": "MDS",
+  "fold": 0,
+  "split_sha256": "d4d04df314d738c027f2f0cf43a5b4253d6caf17c44ee8e3d66936dfd4de67ee",
+  "baseline_validation": {
+    "auc": 0.6505974573607424,
+    "ap": 0.47655305539666315,
+    "ndcg10": 0.213665915044009,
+    "ndcg30": 0.2490245392300263
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.6505974573607424,
+      "ap": 0.47655305539666315,
+      "ndcg10": 0.213665915044009,
+      "ndcg30": 0.2490245392300263
+    },
+    "coldmask": {
+      "auc": 0.7161219190204697,
+      "ap": 0.5525709252589105,
+      "ndcg10": 0.18760003732826994,
+      "ndcg30": 0.22339765712405668
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "standardized",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 10,
+        "intercept": false,
+        "source": "coldmask_gnn",
+        "popularity_power": 0,
+        "ease_weight": 0,
+        "ease_penalty": 10,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 1,
+        "beta": 0.5,
+        "expert": "coldmask"
+      },
+      "validation": {
+        "auc": 0.7527527527527527,
+        "ap": 0.5659282403828557,
+        "ndcg10": 0.14917572257063294,
+        "ndcg30": 0.1793207679994664
+      },
+      "baseline_mean": -1.3995798547380969,
+      "baseline_scale": 0.8145364138778157,
+      "profile_mean": 0.004792690341716672,
+      "profile_scale": 0.007211547220531486
+    },
+    "ndcg10": {
+      "config": {
+        "view": "centered",
+        "family": "cosine",
+        "gamma": 1,
+        "ridge": 1,
+        "intercept": true,
+        "source": "entity_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "candidate_smoothing": "attributes",
+        "candidate_weight": 0.5,
+        "beta": 0.9,
+        "expert": "coldmask"
+      },
+      "validation": {
+        "auc": 0.5539645926119356,
+        "ap": 0.43847829443703135,
+        "ndcg10": 0.3731999891779519,
+        "ndcg30": 0.32078791656608585
+      },
+      "baseline_mean": -1.3995798547380969,
+      "baseline_scale": 0.8145364138778157,
+      "profile_mean": 0.031852468977412465,
+      "profile_scale": 0.045071121217830155
+    }
+  },
+  "configurations_evaluated": 5604,
+  "seconds": 37.55910465680063,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 2.288818359375e-05
+        },
+        {
+          "entity": 72,
+          "absolute_error": 7.62939453125e-06
+        },
+        {
+          "entity": 139,
+          "absolute_error": 1.1444091796875e-05
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3703,
+      "test_labels_read": false
+    },
+    "coldmask": {
+      "expert": "coldmask",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 1.33514404296875e-05
+        },
+        {
+          "entity": 72,
+          "absolute_error": 2.6226043701171875e-06
+        },
+        {
+          "entity": 139,
+          "absolute_error": 5.7220458984375e-06
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3703,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "e835cb2f4edab99fcb1f90897433022c98c617fcdfa3e8434854e0b0a45a4377",
+    "coldmask": "06eea56a474e2bf8efedb0979d56d7586a8236a41eaa358f3766d4a9617e0293"
+  },
+  "selected_validation_replay_verified": true
+}

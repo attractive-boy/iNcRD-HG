@@ -1,0 +1,111 @@
+{
+  "kind": "rna",
+  "dataset": "MDR",
+  "fold": 1,
+  "split_sha256": "5d402e0a7ffe580fc64e3486051580b8489119d2080d1bad72fdd1ffef893938",
+  "baseline_validation": {
+    "auc": 0.8981572650857479,
+    "ap": 0.8874608690572481,
+    "ndcg10": 0.7671803890060611,
+    "ndcg30": null
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.8981572650857479,
+      "ap": 0.8874608690572481,
+      "ndcg10": 0.7671803890060611,
+      "ndcg30": null
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "centered",
+        "family": "rbf",
+        "gamma": 2,
+        "ridge": 10,
+        "intercept": true,
+        "source": "combined",
+        "popularity_power": 0.5,
+        "ease_weight": 0.5,
+        "ease_penalty": 10,
+        "candidate_smoothing": "none",
+        "candidate_weight": 0,
+        "beta": 0.9,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.9130369423879138,
+        "ap": 0.9108893493039909,
+        "ndcg10": 0.7876911999368856,
+        "ndcg30": null
+      },
+      "baseline_mean": -0.4385997884227002,
+      "baseline_scale": 1.8362947887833017,
+      "profile_mean": 0.006083421786610783,
+      "profile_scale": 0.00800110865970932
+    },
+    "ndcg10": {
+      "config": {
+        "view": "standardized",
+        "family": "cosine",
+        "gamma": 1,
+        "ridge": 1,
+        "intercept": true,
+        "source": "combined",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 1,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.8983977852105178,
+        "ap": 0.894573608825186,
+        "ndcg10": 0.8399611871959153,
+        "ndcg30": null
+      },
+      "baseline_mean": -0.4385997884227002,
+      "baseline_scale": 1.8362947887833017,
+      "profile_mean": 0.06729261081827762,
+      "profile_scale": 0.10121652328125272
+    }
+  },
+  "configurations_evaluated": 1972,
+  "seconds": 18.36040131561458,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 5.7220458984375e-06
+        },
+        {
+          "entity": 661,
+          "absolute_error": 3.814697265625e-06
+        },
+        {
+          "entity": 1316,
+          "absolute_error": 5.245208740234375e-06
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3687,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "312edd647a728b8f5816d757fdcefccd77c6e2883a4fa5eea007aba65f37c68f"
+  },
+  "selected_validation_replay_verified": true
+}

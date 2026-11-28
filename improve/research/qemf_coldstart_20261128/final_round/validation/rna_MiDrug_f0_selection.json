@@ -1,0 +1,100 @@
+{
+  "kind": "rna",
+  "dataset": "MiDrug",
+  "fold": 0,
+  "selected": {
+    "classification": {
+      "recipe": {
+        "weights": {
+          "profile_auc": 0.5,
+          "neural_auc": 0.5
+        },
+        "normalization": "global",
+        "criterion": "auc",
+        "statistics": {
+          "qemf": {
+            "mean": -2.004520209005409,
+            "scale": 2.156971739898747
+          },
+          "profile_auc": {
+            "mean": 2.162991585266667e-17,
+            "scale": 0.954601474577527
+          },
+          "neural_auc": {
+            "mean": -1.2593562467279304e-08,
+            "scale": 0.9485366106426373
+          }
+        }
+      },
+      "validation": {
+        "auc": 0.9570257649863825,
+        "ap": 0.9175340137377054,
+        "ndcg10": 0.8186872361635554,
+        "ndcg30": 0.8573410018974351
+      }
+    },
+    "ranking": {
+      "recipe": {
+        "weights": {
+          "profile_ndcg10": 1.0
+        },
+        "normalization": "global",
+        "criterion": "ndcg10",
+        "statistics": {
+          "qemf": {
+            "mean": -2.004520209005409,
+            "scale": 2.156971739898747
+          },
+          "profile_ndcg10": {
+            "mean": 3.604985975444445e-18,
+            "scale": 0.9764799172247058
+          },
+          "neural_ndcg10": {
+            "mean": 1.5788350758684745e-09,
+            "scale": 0.9529766539989872
+          }
+        }
+      },
+      "validation": {
+        "auc": 0.9485560204687457,
+        "ap": 0.9105892424253554,
+        "ndcg10": 0.832397874094071,
+        "ndcg30": 0.9237757786323817
+      }
+    }
+  },
+  "source_sha256": {
+    "profile_selection": "bbe02117450bb20ce8310a3ed728a9bd3428567671253eaf27b9c2585634dc8e",
+    "neural_selection": "ddd298139fb524e8fd0fb578bacbec1e9d19203065208108045aef190bc4a8fb",
+    "split": "dea8c156fda835769f2e20f5f229cc0880def8580eed1dd4616ef6b14ea0d3fc",
+    "code": {
+      "final_fusion": "d78a1d7690d40d8b37a0a367e1e927e16d36243f1628cc294153ff174b362ebe",
+      "profile": {
+        "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+        "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+      },
+      "neural": {
+        "neural_cold.py": "17ccadd322e1113e4f54f2c4d854f009c5160d1fb32414dedb90d6285be4adfa",
+        "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+        "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+      }
+    }
+  },
+  "code_sha256": {
+    "final_fusion": "d78a1d7690d40d8b37a0a367e1e927e16d36243f1628cc294153ff174b362ebe",
+    "profile": {
+      "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+      "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+    },
+    "neural": {
+      "neural_cold.py": "17ccadd322e1113e4f54f2c4d854f009c5160d1fb32414dedb90d6285be4adfa",
+      "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+      "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+    }
+  },
+  "test_labels_read": false,
+  "validation_replay_verified": true,
+  "classification_selection": "validation AUC",
+  "ranking_selection": "ndcg10",
+  "drug_primary_comparison": "Use the AUC-selected classification recipe for manuscript-matched drug ranking."
+}

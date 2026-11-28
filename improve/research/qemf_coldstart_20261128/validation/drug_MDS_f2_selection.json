@@ -1,0 +1,139 @@
+{
+  "kind": "drug",
+  "dataset": "MDS",
+  "fold": 2,
+  "split_sha256": "73a80fc395f71de77c86c60b42e1fa50526f22687103ce5346c5a38fc362bfe4",
+  "baseline_validation": {
+    "auc": 0.6995245443856555,
+    "ap": 0.7851780578739331,
+    "ndcg10": 0.41016327043052014,
+    "ndcg30": 0.5817555652028692
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.6995245443856555,
+      "ap": 0.7851780578739331,
+      "ndcg10": 0.41016327043052014,
+      "ndcg30": 0.5817555652028692
+    },
+    "coldmask": {
+      "auc": 0.7167813051146384,
+      "ap": 0.8199850512906596,
+      "ndcg10": 0.43272199505368747,
+      "ndcg30": 0.5632224308443573
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "standardized",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 1,
+        "intercept": true,
+        "source": "entity_gnn",
+        "popularity_power": 0,
+        "ease_weight": 0.5,
+        "ease_penalty": 10,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 0.9,
+        "expert": "coldmask"
+      },
+      "validation": {
+        "auc": 0.7767798353909464,
+        "ap": 0.8517170354884218,
+        "ndcg10": 0.2919723997446082,
+        "ndcg30": 0.4630840236271987
+      },
+      "baseline_mean": -0.4426996724636659,
+      "baseline_scale": 0.5854747855055391,
+      "profile_mean": 0.026172818731820802,
+      "profile_scale": 0.03961350578992917
+    },
+    "ndcg10": {
+      "config": {
+        "view": "standardized",
+        "family": "cosine",
+        "gamma": 1,
+        "ridge": 1,
+        "intercept": true,
+        "source": "coldmask_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "none",
+        "candidate_weight": 0,
+        "beta": 0.1,
+        "expert": "coldmask"
+      },
+      "validation": {
+        "auc": 0.7234024103468548,
+        "ap": 0.8277797188267209,
+        "ndcg10": 0.47048095747155483,
+        "ndcg30": 0.567219464639985
+      },
+      "baseline_mean": -0.4426996724636659,
+      "baseline_scale": 0.5854747855055391,
+      "profile_mean": 0.055635952779209054,
+      "profile_scale": 0.08466261682231647
+    }
+  },
+  "configurations_evaluated": 5604,
+  "seconds": 44.32027472369373,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 3,
+          "absolute_error": 2.956390380859375e-05
+        },
+        {
+          "entity": 72,
+          "absolute_error": 5.7220458984375e-06
+        },
+        {
+          "entity": 139,
+          "absolute_error": 1.9073486328125e-05
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 2913,
+      "test_labels_read": false
+    },
+    "coldmask": {
+      "expert": "coldmask",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 3,
+          "absolute_error": 1.52587890625e-05
+        },
+        {
+          "entity": 72,
+          "absolute_error": 3.814697265625e-06
+        },
+        {
+          "entity": 139,
+          "absolute_error": 1.33514404296875e-05
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 2913,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "cc1e26de93336ffe0d2acfbf99c4a77c8f081a7e8a4a33b37bdee6c2f86efedd",
+    "coldmask": "854f29e182bd84548a8c82eaaa23cc692352a9974f051fee94646e0be7b9c6e2"
+  },
+  "selected_validation_replay_verified": true
+}

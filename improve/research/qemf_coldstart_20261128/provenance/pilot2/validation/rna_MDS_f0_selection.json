@@ -1,0 +1,91 @@
+{
+  "kind": "rna",
+  "dataset": "MDS",
+  "fold": 0,
+  "split_sha256": "5e4957cd3ebce4a1556083742651b6f94db1e96e2bff37391c8930f459dcf530",
+  "baseline_validation": {
+    "auc": 0.9149233952397877,
+    "ap": 0.897619766997515,
+    "ndcg10": 0.778319659935591,
+    "ndcg30": null
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "raw",
+        "family": "rbf",
+        "gamma": 2,
+        "ridge": 10,
+        "intercept": true,
+        "source": "attributes",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "beta": 1
+      },
+      "validation": {
+        "auc": 0.9237699294977229,
+        "ap": 0.9085420012266134,
+        "ndcg10": 0.7899440889872469,
+        "ndcg30": null
+      },
+      "baseline_mean": -1.811444669311325,
+      "baseline_scale": 2.238227880393402,
+      "profile_mean": 0.05520226517414158,
+      "profile_scale": 0.131166015451542
+    },
+    "ndcg10": {
+      "config": {
+        "view": "standardized",
+        "family": "rbf",
+        "gamma": 2,
+        "ridge": 10,
+        "intercept": true,
+        "source": "entity_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "beta": 0.9
+      },
+      "validation": {
+        "auc": 0.9194031413324076,
+        "ap": 0.9016761742094885,
+        "ndcg10": 0.8092215506961192,
+        "ndcg30": null
+      },
+      "baseline_mean": -1.811444669311325,
+      "baseline_scale": 2.238227880393402,
+      "profile_mean": 0.05399484024025969,
+      "profile_scale": 0.1304459729618961
+    }
+  },
+  "configurations_evaluated": 796,
+  "seconds": 12.935229290276766,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "physical_deletion_comparisons": [
+      {
+        "entity": 0,
+        "absolute_error": 1.430511474609375e-06
+      },
+      {
+        "entity": 623,
+        "absolute_error": 2.6226043701171875e-06
+      },
+      {
+        "entity": 1251,
+        "absolute_error": 1.430511474609375e-06
+      }
+    ],
+    "tolerance": 0.0003,
+    "absent_entity_states_equal_unmodified_encoder": true,
+    "graph_target_edges": 3500,
+    "test_labels_read": false
+  },
+  "source_sha256": "54ee416e5e010961d1732d327b21499b8256173b3a8e34874ce902ee1fa70137",
+  "implementation_sha256": {
+    "profile_transfer.py": "54ee416e5e010961d1732d327b21499b8256173b3a8e34874ce902ee1fa70137",
+    "entity_masking.py": "d7b86a70c9b3e29e133ffd1b5718e53c61642099bde1764538f47e2465f3ec33"
+  },
+  "selected_validation_replay_verified": true
+}

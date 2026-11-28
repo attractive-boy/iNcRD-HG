@@ -1,0 +1,139 @@
+{
+  "kind": "drug",
+  "dataset": "MiDrug",
+  "fold": 0,
+  "split_sha256": "78e8be2ebd51a45563161fea8897053aa8b9a5eb206c8be195ad1ea2f9acf94d",
+  "baseline_validation": {
+    "auc": 0.7180372081256973,
+    "ap": 0.6944515026831644,
+    "ndcg10": 0.4872651052413708,
+    "ndcg30": 0.49771398750316415
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.7180372081256973,
+      "ap": 0.6944515026831644,
+      "ndcg10": 0.4872651052413708,
+      "ndcg30": 0.49771398750316415
+    },
+    "coldmask": {
+      "auc": 0.8267978556032242,
+      "ap": 0.8000187226732944,
+      "ndcg10": 0.6081369896704301,
+      "ndcg30": 0.6106604484084807
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "standardized",
+        "family": "rbf",
+        "gamma": 2,
+        "ridge": 1,
+        "intercept": false,
+        "source": "combined_coldmask",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 1,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.8790328728956287,
+        "ap": 0.8295892078382963,
+        "ndcg10": 0.5607669182094259,
+        "ndcg30": 0.5679971586100369
+      },
+      "baseline_mean": -1.4183942590169347,
+      "baseline_scale": 2.054986438066827,
+      "profile_mean": 0.06426839137870913,
+      "profile_scale": 0.12748426801434973
+    },
+    "ndcg10": {
+      "config": {
+        "view": "standardized",
+        "family": "rbf",
+        "gamma": 2,
+        "ridge": 10,
+        "intercept": true,
+        "source": "attributes",
+        "popularity_power": 0,
+        "ease_weight": 0,
+        "ease_penalty": 10,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 0.25,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.7583594394349993,
+        "ap": 0.7218931506393553,
+        "ndcg10": 0.7330870881795151,
+        "ndcg30": 0.6477277597940165
+      },
+      "baseline_mean": -1.4183942590169347,
+      "baseline_scale": 2.054986438066827,
+      "profile_mean": 0.03658606739402258,
+      "profile_scale": 0.024676825563255535
+    }
+  },
+  "configurations_evaluated": 5844,
+  "seconds": 37.24955585971475,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 5.340576171875e-05
+        },
+        {
+          "entity": 117,
+          "absolute_error": 1.4901161193847656e-07
+        },
+        {
+          "entity": 215,
+          "absolute_error": 3.129243850708008e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3367,
+      "test_labels_read": false
+    },
+    "coldmask": {
+      "expert": "coldmask",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 5.340576171875e-05
+        },
+        {
+          "entity": 117,
+          "absolute_error": 4.76837158203125e-07
+        },
+        {
+          "entity": 215,
+          "absolute_error": 4.76837158203125e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3367,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "8382c75c08a07f559bc1a3b90b0d638a6cd8201fd5cf50d00daa6d9b61f0251f",
+    "coldmask": "1350e7d28a47df637e0adfaca74a809fd6bb5cee8e6ac123747046c4eaa21fb1"
+  },
+  "selected_validation_replay_verified": true
+}

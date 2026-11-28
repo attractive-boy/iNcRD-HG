@@ -1,0 +1,139 @@
+{
+  "kind": "drug",
+  "dataset": "MDS",
+  "fold": 1,
+  "split_sha256": "c247300b03f8d5f2330c0c07cdc671bb39c37c5bd60cf6ab3c8c937368a977a3",
+  "baseline_validation": {
+    "auc": 0.7667892164922689,
+    "ap": 0.7959969944075757,
+    "ndcg10": 0.43347931695774333,
+    "ndcg30": 0.5565046158154441
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.7667892164922689,
+      "ap": 0.7959969944075757,
+      "ndcg10": 0.43347931695774333,
+      "ndcg30": 0.5565046158154441
+    },
+    "coldmask": {
+      "auc": 0.7534928892601191,
+      "ap": 0.7795934301900781,
+      "ndcg10": 0.4596250370589461,
+      "ndcg30": 0.5464769922569548
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "standardized",
+        "family": "cosine",
+        "gamma": 1,
+        "ridge": 0.1,
+        "intercept": true,
+        "source": "coldmask_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 1,
+        "beta": 0.5,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.8190252575409795,
+        "ap": 0.8069906203626445,
+        "ndcg10": 0.43469381063151574,
+        "ndcg30": 0.5185406091709643
+      },
+      "baseline_mean": 1.349535795781755,
+      "baseline_scale": 0.9187189677419005,
+      "profile_mean": 0.033613772262336875,
+      "profile_scale": 0.037793665353835354
+    },
+    "ndcg10": {
+      "config": {
+        "view": "standardized",
+        "family": "cosine",
+        "gamma": 1,
+        "ridge": 1,
+        "intercept": true,
+        "source": "coldmask_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 1,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.7651954110680689,
+        "ap": 0.7580370748256641,
+        "ndcg10": 0.6321176421797171,
+        "ndcg30": 0.6506781610575588
+      },
+      "baseline_mean": 1.349535795781755,
+      "baseline_scale": 0.9187189677419005,
+      "profile_mean": 0.04665250121830008,
+      "profile_scale": 0.050183357356412835
+    }
+  },
+  "configurations_evaluated": 5604,
+  "seconds": 41.107812916859984,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 1.33514404296875e-05
+        },
+        {
+          "entity": 72,
+          "absolute_error": 3.814697265625e-06
+        },
+        {
+          "entity": 139,
+          "absolute_error": 1.1444091796875e-05
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3273,
+      "test_labels_read": false
+    },
+    "coldmask": {
+      "expert": "coldmask",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 3.0517578125e-05
+        },
+        {
+          "entity": 72,
+          "absolute_error": 7.62939453125e-06
+        },
+        {
+          "entity": 139,
+          "absolute_error": 1.71661376953125e-05
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3273,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "903a7b95e318cab1f36cc4d2f6d47d5efdcfb281453d2147c28b7d0c4f3f815d",
+    "coldmask": "2475bf836ec54707337a87a4ef13000a7253eb6ab5f569261298ade39e55daf4"
+  },
+  "selected_validation_replay_verified": true
+}

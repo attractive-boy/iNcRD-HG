@@ -1,0 +1,61 @@
+{
+  "kind": "rna",
+  "dataset": "MDR",
+  "fold": 0,
+  "split_sha256": "0e53d78a8eba9c7a2f49b9d90ea4d9132bc3c99c8af29f145670fd0d36f4dec3",
+  "baseline_validation": {
+    "auc": 0.9229603192877427,
+    "ap": 0.9032626444666515,
+    "ndcg10": 0.7223920912923395,
+    "ndcg30": null
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "standardized",
+        "family": "rbf",
+        "gamma": 2,
+        "ridge": 10,
+        "popularity_power": 0,
+        "ease_weight": 0,
+        "ease_penalty": 10,
+        "beta": 0.9
+      },
+      "validation": {
+        "auc": 0.9297744454678025,
+        "ap": 0.9158772327933399,
+        "ndcg10": 0.7297145435260269,
+        "ndcg30": null
+      },
+      "baseline_mean": 0.6471136579614508,
+      "baseline_scale": 1.6529154167345008,
+      "profile_mean": 0.025839147288007992,
+      "profile_scale": 0.05636558172530495
+    },
+    "ndcg10": {
+      "config": {
+        "view": "raw",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 1,
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "beta": 1
+      },
+      "validation": {
+        "auc": 0.9169472906592985,
+        "ap": 0.8982212115974947,
+        "ndcg10": 0.7515229258700447,
+        "ndcg30": null
+      },
+      "baseline_mean": 0.6471136579614508,
+      "baseline_scale": 1.6529154167345008,
+      "profile_mean": 0.028991334511400207,
+      "profile_scale": 0.07088377766736328
+    }
+  },
+  "configurations_evaluated": 306,
+  "seconds": 18.36762890778482,
+  "test_labels_read": false
+}

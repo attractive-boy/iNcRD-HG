@@ -1,0 +1,111 @@
+{
+  "kind": "rna",
+  "dataset": "MDS",
+  "fold": 3,
+  "split_sha256": "6299907fe413ed9a8f3dc26a55fa65382854aa9b4dc38d6a4690f77856fda518",
+  "baseline_validation": {
+    "auc": 0.9057044822061057,
+    "ap": 0.8946777803093096,
+    "ndcg10": 0.7543858400103598,
+    "ndcg30": null
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.9057044822061057,
+      "ap": 0.8946777803093096,
+      "ndcg10": 0.7543858400103598,
+      "ndcg30": null
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "raw",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 0.01,
+        "intercept": true,
+        "source": "attributes",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 10,
+        "candidate_smoothing": "none",
+        "candidate_weight": 0,
+        "beta": 0.9,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.9149440251307136,
+        "ap": 0.9134821907516466,
+        "ndcg10": 0.8230267041778853,
+        "ndcg30": null
+      },
+      "baseline_mean": 0.0975513118589711,
+      "baseline_scale": 1.6738274958566526,
+      "profile_mean": 0.05417281652756076,
+      "profile_scale": 0.14033297768877476
+    },
+    "ndcg10": {
+      "config": {
+        "view": "centered",
+        "family": "rbf",
+        "gamma": 2,
+        "ridge": 10,
+        "intercept": true,
+        "source": "entity_gnn",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 1,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.9016381345926802,
+        "ap": 0.8989425261779916,
+        "ndcg10": 0.8565104022549771,
+        "ndcg30": null
+      },
+      "baseline_mean": 0.0975513118589711,
+      "baseline_scale": 1.6738274958566526,
+      "profile_mean": 0.04469138157644125,
+      "profile_scale": 0.07249605934326749
+    }
+  },
+  "configurations_evaluated": 2092,
+  "seconds": 18.944635512307286,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 1.1920928955078125e-06
+        },
+        {
+          "entity": 612,
+          "absolute_error": 1.9073486328125e-06
+        },
+        {
+          "entity": 1249,
+          "absolute_error": 3.0994415283203125e-06
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3431,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "f882432fd89710c69a742dc27879f3365d165e1ffde72d46bbc5b185ad65bc3d"
+  },
+  "selected_validation_replay_verified": true
+}

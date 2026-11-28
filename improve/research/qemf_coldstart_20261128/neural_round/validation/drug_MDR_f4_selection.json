@@ -1,0 +1,204 @@
+{
+  "kind": "drug",
+  "dataset": "MDR",
+  "fold": 4,
+  "selected": {
+    "auc": {
+      "recipe": {
+        "beta": 0,
+        "expert": "coldmask",
+        "baseline_mean": -1.2381171909237665,
+        "baseline_scale": 1.0189129208112786
+      },
+      "validation": {
+        "auc": 0.7798360593608047,
+        "ap": 0.8596621568621792,
+        "ndcg10": 0.38288510323938524,
+        "ndcg30": 0.41950134214433976
+      }
+    },
+    "ndcg10": {
+      "recipe": {
+        "expert": "coldmask",
+        "beta": 0.75,
+        "rank_weight": 0.05,
+        "epoch": 185,
+        "checkpoint": "fits/drug_MDR_f4/rank_0.05/epoch_185.pt",
+        "baseline_mean": -1.2381171909237665,
+        "baseline_scale": 1.0189129208112786,
+        "neural_mean": -5.379172973109153,
+        "neural_scale": 4.380934762963809,
+        "checkpoint_sha256": "91bf79280f0ae8c43e3f59350ab89c69f79262f7bf84314487770af3890c109f"
+      },
+      "validation": {
+        "auc": 0.658698382791647,
+        "ap": 0.7993986978706227,
+        "ndcg10": 0.47470108488228197,
+        "ndcg30": 0.4564867344858152
+      }
+    },
+    "ndcg30": {
+      "recipe": {
+        "expert": "coldmask",
+        "beta": 0.75,
+        "rank_weight": 0.05,
+        "epoch": 50,
+        "checkpoint": "fits/drug_MDR_f4/rank_0.05/epoch_050.pt",
+        "baseline_mean": -1.2381171909237665,
+        "baseline_scale": 1.0189129208112786,
+        "neural_mean": -2.948180271679825,
+        "neural_scale": 2.7583395371621715,
+        "checkpoint_sha256": "410eacb15a3b6a805657c0b8573ab7bd28d4ce1a8174b1cd781795ad6587398c"
+      },
+      "validation": {
+        "auc": 0.6495538735578043,
+        "ap": 0.7933352341256008,
+        "ndcg10": 0.4280870894997192,
+        "ndcg30": 0.4646347424636468
+      }
+    }
+  },
+  "baseline_validation": {
+    "qemf": {
+      "auc": 0.7085316267914088,
+      "ap": 0.8003426590087608,
+      "ndcg10": 0.4015198921730814,
+      "ndcg30": 0.4207840016287303
+    },
+    "coldmask": {
+      "auc": 0.7798360593608047,
+      "ap": 0.8596621568621792,
+      "ndcg10": 0.38288510323938524,
+      "ndcg30": 0.41950134214433976
+    }
+  },
+  "split_sha256": "aa4aab81d426f0e7277eb1306fab4999045ed66f6489b5371d52f92a6495c036",
+  "code_sha256": {
+    "neural_cold.py": "17ccadd322e1113e4f54f2c4d854f009c5160d1fb32414dedb90d6285be4adfa",
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "teacher": "coldmask",
+  "teacher_checkpoint_sha256": "f47c32d352fb8b22af4f70238bc81e819b01d289015238b8cb16faf7a7b192ff",
+  "masked_context_audit": [
+    {
+      "entities": [
+        0,
+        8,
+        9,
+        15,
+        16,
+        19,
+        29,
+        35,
+        53,
+        56,
+        75,
+        79,
+        84,
+        86,
+        94
+      ],
+      "removed_positive_edges": 1114,
+      "remaining_positive_edges": 2034,
+      "masked_target_degree": 0
+    },
+    {
+      "entities": [
+        13,
+        24,
+        45,
+        51,
+        57,
+        60,
+        68,
+        73,
+        74,
+        77,
+        80,
+        85,
+        89,
+        90
+      ],
+      "removed_positive_edges": 294,
+      "remaining_positive_edges": 2854,
+      "masked_target_degree": 0
+    },
+    {
+      "entities": [
+        5,
+        11,
+        14,
+        21,
+        28,
+        30,
+        39,
+        61,
+        63,
+        65,
+        66,
+        87,
+        88,
+        104
+      ],
+      "removed_positive_edges": 831,
+      "remaining_positive_edges": 2317,
+      "masked_target_degree": 0
+    },
+    {
+      "entities": [
+        17,
+        23,
+        38,
+        42,
+        44,
+        55,
+        67,
+        78,
+        97,
+        98,
+        99,
+        101,
+        102,
+        103
+      ],
+      "removed_positive_edges": 119,
+      "remaining_positive_edges": 3029,
+      "masked_target_degree": 0
+    },
+    {
+      "entities": [
+        1,
+        4,
+        22,
+        32,
+        33,
+        37,
+        49,
+        62,
+        71,
+        81,
+        83,
+        93,
+        95,
+        100
+      ],
+      "removed_positive_edges": 790,
+      "remaining_positive_edges": 2358,
+      "masked_target_degree": 0
+    }
+  ],
+  "test_labels_read": false,
+  "validation_replay_verified": true,
+  "epochs": 200,
+  "rank_weights": [
+    0.0,
+    0.05,
+    0.2
+  ],
+  "seconds": 47.14215764030814,
+  "classification_selection": "validation AUC",
+  "rna_ranking_selection": "validation NDCG@10",
+  "drug_primary_ranking_selection": "validation AUC",
+  "drug_secondary_ranking_selection": "validation NDCG@30"
+}

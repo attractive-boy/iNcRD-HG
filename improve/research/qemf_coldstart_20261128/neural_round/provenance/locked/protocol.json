@@ -1,0 +1,41 @@
+{
+  "objective": "Improve both entity-held-out cold-start directions on MiDrug, MDR and MDS, measuring sampled AUC/AP and complete-candidate ranking.",
+  "status": "All-six-case pilot passed; family frozen before full validation",
+  "previous_round": "../selection_lock.json",
+  "previous_round_results_previously_observed": true,
+  "previous_comparison_sha256": "c92514f3bdc4c95d86d779b2f63ee603ef3e11badf80a908ad3709a7200ac147",
+  "interpretation": "Exploratory follow-up on known historical folds; within-round choices use training/validation only; independent regrouping is required for confirmatory claims.",
+  "frozen_encoder_teacher": "original QEMF for held-out miRNAs; existing drug-coldmask QEMF for held-out drugs",
+  "training": "Five fixed target-entity groups; physical deletion of all target/reverse edges of the active group; only active cold entities train the decoder.",
+  "decoder": "Attribute+frozen-context-encoder projections 128->64, layer norm, dropout 0.2; bilinear interaction and separate feature-derived biases; no entity-ID embeddings.",
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "gradient_clip_norm": 1.0,
+    "epochs": 200,
+    "seed": 42
+  },
+  "loss": "Sampled-training BCE plus entity-uniform softplus loss against the top-k unannotated training-row candidates (k=10 RNA, k=30 drug).",
+  "rank_weights": [
+    0,
+    0.05,
+    0.2
+  ],
+  "fusion_beta": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "classification_selection": "validation AUC",
+  "rna_primary_ranking_selection": "validation NDCG@10",
+  "drug_primary_ranking_selection": "validation AUC, retained for comparison with the manuscript",
+  "drug_secondary_ranking_selection": "validation NDCG@30, reported separately as a ranking-focused recipe",
+  "eligible_ranking": "RNA >10 positives; drug >30 positives; every opposite-type candidate; stable ascending-index tie rule.",
+  "test_selection": "All 30 selections and source hashes must be locked before this round evaluates test labels.",
+  "external_features_added": false,
+  "manuscript_edited": false,
+  "classification_scoring": "Raw model scores/logits for all complete archived pools; published probability-only controls retained separately and excluded from raw-score best-comparator claims."
+}

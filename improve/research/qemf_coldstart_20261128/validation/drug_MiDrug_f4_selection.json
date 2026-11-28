@@ -1,0 +1,139 @@
+{
+  "kind": "drug",
+  "dataset": "MiDrug",
+  "fold": 4,
+  "split_sha256": "35a3898e51af5a2d747d49072d2b3416bacecf814c49edb7193f061f9327714b",
+  "baseline_validation": {
+    "auc": 0.88841376664482,
+    "ap": 0.9082667537542106,
+    "ndcg10": 0.4525737220888753,
+    "ndcg30": 0.7233867169069237
+  },
+  "expert_validation": {
+    "qemf": {
+      "auc": 0.88841376664482,
+      "ap": 0.9082667537542106,
+      "ndcg10": 0.4525737220888753,
+      "ndcg30": 0.7233867169069237
+    },
+    "coldmask": {
+      "auc": 0.9432965135796154,
+      "ap": 0.946783667741888,
+      "ndcg10": 0.44590277686344443,
+      "ndcg30": 0.7006071393434817
+    }
+  },
+  "selected": {
+    "auc": {
+      "config": {
+        "view": "centered",
+        "family": "cosine",
+        "gamma": 1,
+        "ridge": 10,
+        "intercept": true,
+        "source": "combined_coldmask",
+        "popularity_power": 0.5,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 0.5,
+        "expert": "coldmask"
+      },
+      "validation": {
+        "auc": 0.9549890499864125,
+        "ap": 0.9502759489531797,
+        "ndcg10": 0.42685075062313393,
+        "ndcg30": 0.6688898796849058
+      },
+      "baseline_mean": -0.7860738047636046,
+      "baseline_scale": 2.2798838038272424,
+      "profile_mean": 0.014715352411130617,
+      "profile_scale": 0.026105264782455877
+    },
+    "ndcg10": {
+      "config": {
+        "view": "standardized",
+        "family": "rbf",
+        "gamma": 8,
+        "ridge": 0.1,
+        "intercept": false,
+        "source": "combined_coldmask",
+        "popularity_power": 0,
+        "ease_weight": 1,
+        "ease_penalty": 50,
+        "candidate_smoothing": "neighbor",
+        "candidate_weight": 0.5,
+        "beta": 0.9,
+        "expert": "qemf"
+      },
+      "validation": {
+        "auc": 0.8790806784212798,
+        "ap": 0.8754018895842215,
+        "ndcg10": 0.5114524657645391,
+        "ndcg30": 0.7281373038427319
+      },
+      "baseline_mean": -1.3829638736437384,
+      "baseline_scale": 2.1762498334473532,
+      "profile_mean": 0.011744311665396686,
+      "profile_scale": 0.05837280506716771
+    }
+  },
+  "configurations_evaluated": 5844,
+  "seconds": 37.28168026357889,
+  "test_labels_read": false,
+  "entity_masking_audit": {
+    "qemf": {
+      "expert": "qemf",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 5.340576171875e-05
+        },
+        {
+          "entity": 118,
+          "absolute_error": 1.0728836059570312e-06
+        },
+        {
+          "entity": 214,
+          "absolute_error": 2.0116567611694336e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3280,
+      "test_labels_read": false
+    },
+    "coldmask": {
+      "expert": "coldmask",
+      "physical_deletion_comparisons": [
+        {
+          "entity": 0,
+          "absolute_error": 6.103515625e-05
+        },
+        {
+          "entity": 118,
+          "absolute_error": 9.5367431640625e-07
+        },
+        {
+          "entity": 214,
+          "absolute_error": 4.76837158203125e-07
+        }
+      ],
+      "tolerance": 0.0003,
+      "absent_entity_states_equal_unmodified_encoder": true,
+      "graph_target_edges": 3280,
+      "test_labels_read": false
+    }
+  },
+  "source_sha256": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+  "implementation_sha256": {
+    "profile_transfer.py": "7a0f6e56960bb61ed862521dc8cd10df65491691a463a567f3b1593ab2d1697e",
+    "entity_masking.py": "a117e77d23e6b9964f2dda3067dc1cc34eac65267f51417e38582d1b6671a421"
+  },
+  "expert_checkpoint_sha256": {
+    "qemf": "bfe220628aa98700c08085709b957cb163d8daaf9c77229d608b07c5d58db13a",
+    "coldmask": "04c34fe058fa0499162979330e7e3417f40a8e42b68475dc2628d687c4171eb5"
+  },
+  "selected_validation_replay_verified": true
+}
