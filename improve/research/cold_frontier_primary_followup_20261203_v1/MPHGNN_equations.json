@@ -1,0 +1,107 @@
+[
+  {
+    "id": "deqn01",
+    "label": "(1)",
+    "latex": "\n\\begin{equation*} \\mathrm{S}={\\mathrm{S}}_{\\mathrm{independent}}\\cup{\\mathrm{S}}_{\\mathrm{benchmark}}, \\end{equation*}"
+  },
+  {
+    "id": "deqn02",
+    "label": "(2)",
+    "latex": "\n\\begin{equation*} {\\mathrm{S}}_{\\mathrm{benchmark}}={\\mathrm{S}}_{\\mathrm{train}}\\cup{\\mathrm{S}}_{\\mathrm{validation}}, \\end{equation*}"
+  },
+  {
+    "id": "deqn03",
+    "label": "(3)",
+    "latex": "\n\\begin{equation*} {\\mathbf{H}}_m=\\left[{h}_1,{h}_2,\\cdots, {h}_n\\right], \\end{equation*}"
+  },
+  {
+    "id": "deqn04",
+    "label": "(4)",
+    "latex": "\n\\begin{equation*} {\\mathbf{H}}_d^l=\\mathrm{ChemBERTa}\\left({\\mathbf{H}}_d^{l-1}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn05",
+    "label": "(5)",
+    "latex": "\n\\begin{equation*} {\\mathbf{H}}_g=\\mathrm{GAT}\\left(\\left[{\\mathbf{X}}_{m-g}\\Big\\Vert{\\mathbf{X}}_{d-g}\\right],{\\mathbf{E}}_{g-g}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn06",
+    "label": "(6)",
+    "latex": "\n\\begin{equation*} {\\mathbf{X}}_{m-g}=\\mathrm{GCN}\\left({\\mathbf{E}}_{m-g}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn07",
+    "label": "(7)",
+    "latex": "\n\\begin{equation*} {\\mathbf{X}}_{d-g}=\\mathrm{GCN}\\left({\\mathbf{E}}_{d-g}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn08",
+    "label": "(8)",
+    "latex": "\n\\begin{equation*}\n\\rho =\\left[{m}_i\\ {g}_n\\ {g}_m\\ {d}_j\\right],\\forall{g}_n\\in{{N}_{m_i}}\\, and\\ {\\forall{g}_m}\\in{N}_{d_j}.\n\\end{equation*}"
+  },
+  {
+    "id": "deqn09",
+    "label": "(9)",
+    "latex": "\n\\begin{eqnarray*}\n{\\mathbf{H}}_{m_i-{d}_j}=\n\\begin{bmatrix}{h}_{m_i}\\Big\\Vert {h}_{g_n}\\Big\\Vert {h}_{g_m}\\ \\Big\\Vert {h}_{d_j}\\\\\n{h}_{m_i}\\ \\Big\\Vert \\vdots \\vdots \\Big\\Vert {h}_{d_j}\\\\\n{h}_{m_i}\\ \\Big\\Vert {h}_{g_k}\\ \\Big\\Vert {h}_{g_l}\\ \\Big\\Vert {h}_{d_j}\\end{bmatrix},\n\\end{eqnarray*}"
+  },
+  {
+    "id": "deqn10",
+    "label": "(10)",
+    "latex": "\n\\begin{equation*} {\\mathbf{H}}_{m_i\\to{g}_n\\to{g}_m\\to{d}_j}=\\mathrm{Mean}\\left(\\mathrm{Mean}\\left(\\mathrm{Linear}\\left(\\mathrm{Mean}\\left({h}_{m_i},{h}_{g_n}\\right)\\right),{h}_{g_m}\\right),{h}_{d_j}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn11",
+    "label": "(11)",
+    "latex": "\n\\begin{equation*} {\\mathbf{H}}_{d_j\\to{g}_m\\to{g}_n\\to{m}_i}=\\mathrm{Mean}\\left(\\mathrm{Mean}\\left(\\mathrm{Linear}\\left(\\mathrm{Mean}\\left({h}_{d_j},{h}_{g_m}\\right)\\right),{h}_{g_n}\\right),{h}_{m_i}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn12",
+    "label": "(12)",
+    "latex": "\n\\begin{equation*}\n{\\mathbf{H}}_{m_i-{d}_j}^{\\rho }=\\left[\\begin{array}{@{}c@{}}{\\mathbf{H}}_{m_i\\to{g}_n\\to{g}_m\\to{d}_j}\\Big\\Vert {\\mathbf{H}}_{d_j\\to{g}_m\\to{g}_n\\to{m}_i}\\\\\n\\vdots\\\\\n{\\mathbf{H}}_{m_i\\to{g}_k\\to{g}_l\\to{d}_j}\\ \\Big\\Vert {\\mathbf{H}}_{d_j\\to{g}_l\\to{g}_k\\to{m}_i}\\end{array}\\right]\\!.\n\\end{equation*}"
+  },
+  {
+    "id": "deqn14",
+    "label": "(13)",
+    "latex": "\n\\begin{equation*} {\\mathbf{H}}_{m_i-{d}_j}^M=\\mathrm{Attentional}\\left({\\mathbf{H}}_{m_i-{d}_j}^{\\rho },{\\mathbf{W}}^{Attn},{\\mathbf{q}}^{Attn}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn15",
+    "label": "(14)",
+    "latex": "\n\\begin{equation*} {\\mathbf{A}}_{m_i-{d}_j}^M=\\left[\\begin{array}{@{}c@{}}{\\mathbf{A}}_1\\\\{}\\vdots \\\\{}{\\mathbf{A}}_N\\end{array}\\right]=\\left[\\begin{array}{@{}c@{}}\\sigma \\left({\\mathbf{H}}_{m_i\\to{g}_n\\to{g}_m\\to{d}_j}\\mathbf{W}{\\mathbf{H}}_{d_j\\to{g}_m\\to{g}_n\\to{m}_i}^{\\mathbf{T}}\\right)\\\\{}\\vdots \\\\{}\\sigma \\left({\\mathbf{H}}_{m_i\\to{g}_k\\to{g}_l\\to{d}_j}\\mathbf{W}{\\mathbf{H}}_{d_j\\to{g}_k\\to{g}_l\\to{m}_i}^{\\mathbf{T}}\\right)\\end{array}\\right], \\end{equation*}"
+  },
+  {
+    "id": "deqn16",
+    "label": "(15)",
+    "latex": "\n\\begin{equation*} {\\mathbf{H}}^{G\\left(l+1\\right)}=\\sigma \\left(\\hat{\\mathbf{A}}{\\mathbf{H}}^{G(l)}{\\mathbf{W}}^{(l)}\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn17",
+    "label": "(16)",
+    "latex": "\n\\begin{equation*} \\hat{\\mathbf{A}}={\\overset{\\sim }{\\mathbf{D}}}^{-\\frac{1}{2}}\\overset{\\sim }{\\mathbf{A}}{\\overset{\\sim }{\\mathbf{D}}}^{-\\frac{1}{2}}, \\end{equation*}"
+  },
+  {
+    "id": "deqn18",
+    "label": "(17)",
+    "latex": "\n\\begin{equation*} {\\mathbf{A}}_{m_i-{d}_j}^G=\\mathrm{Sigmoid}\\left(\\mathrm{MLP}\\left({\\boldsymbol{h}}_{m_i}^G,{\\boldsymbol{h}}_{d_j}^G\\right)\\right), \\end{equation*}"
+  },
+  {
+    "id": "deqn19",
+    "label": "(18)",
+    "latex": "\n\\begin{equation*} {\\mathbf{A}}_{m_i-{d}_j}=\\mathrm{Mean}\\left({\\mathbf{A}}_{m_i-{d}_j}^M,{\\mathbf{A}}_{m_i-{d}_j}^G\\right). \\end{equation*}"
+  },
+  {
+    "id": "deqn20",
+    "label": "(19)",
+    "latex": "\n\\begin{equation*} Loss=\\sum_{i=1}^t\\sum_{j=1}^p\\left[\\left(y-1\\right)\\ast \\log \\left(1-{\\mathbf{A}}_{m_i-{d}_j}\\right)-y\\ast \\log \\left({\\mathbf{A}}_{m_i-{d}_j}\\right)\\right], \\end{equation*}"
+  },
+  {
+    "id": "deqn21",
+    "label": "(20)",
+    "latex": "\n\\begin{equation*} BS=\\frac{1}{N}\\sum_{i=1}^N{\\left({f}_i-{o}_i\\right)}^2, \\end{equation*}"
+  },
+  {
+    "id": "deqn22",
+    "label": "(21)",
+    "latex": "\n\\begin{equation*} MCC=\\frac{TP\\times TN- FP\\times FN}{\\sqrt{\\left( TP+ FP\\right)\\left( TP+ FN\\right)\\left( TN+ FP\\right)\\left( TN+ FN\\right)}}. \\end{equation*}"
+  }
+]

@@ -1,0 +1,1268 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Brief Bioinform</journal-id><journal-id journal-id-type="iso-abbrev">Brief Bioinform</journal-id><journal-id journal-id-type="pmc-domain-id">721</journal-id><journal-id journal-id-type="pmc-domain">bib</journal-id><journal-id journal-id-type="nlm-id">100912837</journal-id><journal-id journal-id-type="publisher-id">bib</journal-id><journal-title-group><journal-title>Briefings in Bioinformatics</journal-title></journal-title-group><issn pub-type="ppub">1467-5463</issn><issn pub-type="epub">1477-4054</issn><?publisher_abbrev oup?><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12853127</article-id><article-id pub-id-type="pmcid-ver">PMC12853127.1</article-id><article-id pub-id-type="pmcaid">12853127</article-id><article-id pub-id-type="pmcaiid">12853127</article-id><article-id pub-id-type="pmid">41608986</article-id><article-id pub-id-type="doi">10.1093/bib/bbag013</article-id><article-id pub-id-type="publisher-id">bbag013</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Problem Solving Protocol</subject></subj-group><subj-group subj-group-type="category-taxonomy-collection"><subject>AcademicSubjects/SCI01060</subject></subj-group></article-categories><title-group><article-title>MPHGNN: metapath-guided heterogeneous graph neural network for miRNA-drug resistance association prediction</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Huang</surname><given-names initials="G">Guangsheng</given-names></name><aff>
+<institution>Key Laboratory of Modern Teaching Technology, Ministry of Education</institution>, <addr-line>No. 199, Chang’an South Road, Yanta District, Xi’an, Shaanxi 710062</addr-line>, <country country="CN">China</country></aff><aff>
+<institution>School of Artificial intelligence and Computer Science, Shaanxi Normal University</institution>, <addr-line>No. 620, West Chang'an Avenue, Chang'an District, Xi'an, Shaanxi 710119</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Peng</surname><given-names initials="Y">Yali</given-names></name><aff>
+<institution>Key Laboratory of Modern Teaching Technology, Ministry of Education</institution>, <addr-line>No. 199, Chang’an South Road, Yanta District, Xi’an, Shaanxi 710062</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Wu</surname><given-names initials="S">Shuai</given-names></name><aff>
+<institution>School of Computer Science and Technology, Xidian University</institution>, <addr-line>No. 266, Xinglong Section, Xifeng Road, Xi’an, Shaanxi 710126</addr-line>, <country country="CN">China</country></aff></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0579-1716</contrib-id><name name-style="western"><surname>Wei</surname><given-names initials="H">Hang</given-names></name><aff>
+<institution>School of Computer Science and Technology, Xidian University</institution>, <addr-line>No. 266, Xinglong Section, Xifeng Road, Xi’an, Shaanxi 710126</addr-line>, <country country="CN">China</country></aff><xref rid="cor1" ref-type="corresp"/></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0162-3595</contrib-id><name name-style="western"><surname>Liu</surname><given-names initials="S">Shigang</given-names></name><aff>
+<institution>School of Artificial intelligence and Computer Science, Shaanxi Normal University</institution>, <addr-line>No. 620, West Chang'an Avenue, Chang'an District, Xi'an, Shaanxi 710119</addr-line>, <country country="CN">China</country></aff><xref rid="cor2" ref-type="corresp"/></contrib></contrib-group><author-notes><corresp id="cor1">Corresponding author. Hang Wei, School of Computer Science and Technology, Xidian University, No. 266, Xinglong Section, Xifeng Road, Xi’an, Shaanxi 710126, China. E-mail: <email>weihang@xidian.edu.cn</email></corresp><corresp id="cor2">Corresponding author. Shigang Liu, School of Artificial intelligence and Computer Science, Shaanxi Normal University, No. 620, West Chang'an Avenue, Chang'an District, Xi'an, Shaanxi 710119, China. E-mail: <email>shgliu@snnu.edu.cn</email></corresp></author-notes><pub-date pub-type="collection"><month>1</month><year>2026</year></pub-date><pub-date pub-type="epub" iso-8601-date="2026-01-29"><day>29</day><month>1</month><year>2026</year></pub-date><volume>27</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">504440</issue-id><elocation-id>bbag013</elocation-id><history><date date-type="received"><day>12</day><month>9</month><year>2025</year></date><date date-type="rev-recd"><day>17</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>05</day><month>1</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>29</day><month>01</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>30</day><month>01</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-01-30 19:25:14.070"><day>30</day><month>01</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© The Author(s) 2026. Published by Oxford University Press.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution-NonCommercial License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">https://creativecommons.org/licenses/by-nc/4.0/</ext-link>), which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited. For commercial re-use, please contact reprints@oup.com for reprints and translation rights for reprints. All other permissions can be obtained through our RightsLink service via the Permissions link on the article page on our site—for further information please contact journals.permissions@oup.com.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="bbag013.pdf"><?pdf-name bbag013.pdf?><?pdf-size 1472898?><?pdf-md5 d2a9d6d6122dbc814027eb95ced2370f?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:0c9d/12853127/d2a9d6d6122d/bbag013.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bbag013.pdf"/><abstract><title>Abstract</title><p>Aberrant expression of microRNAs (miRNAs) is closely associated with the pathogenesis and progression of various diseases, particularly cancer, as well as therapeutic responses. Identification of miRNA-drug resistance associations is critical for drug screening and precision medicine. However, conventional experimental approaches remain time-consuming and labor-intensive, while existing computational methods often face challenge in capturing higher-order semantic inference from sparse prior bipartite association network. To address this, we propose MPHGNN, a heterogeneous graph convolutional network (GCN) architecture for predicting miRNA-drug resistance associations. MPHGNN constructs a miRNA-gene-drug heterogeneous network with multimodal biological features, including miRNA expression profiles, drug structural descriptors, and gene functional similarities, and leverages dual learning modules at both metapath and global levels to capture localized patterns and global representations simultaneously. Experimental results demonstrate that MPHGNN outperforms state-of-the-art methods and enhances the discriminative ability of association representations. Interpretability analyses further reveal that metapaths effectively capture underlying biological mechanisms, while the constructed heterogeneous biological network makes important contributions to prediction.</p></abstract><kwd-group><kwd>miRNA-drug association resistance identification</kwd><kwd>metapath</kwd><kwd>heterogeneous graph neural network</kwd><kwd>interpretability analysis</kwd></kwd-group><funding-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="DOI">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>62302359</award-id><award-id>62302378</award-id><award-id>62377032</award-id><award-id>62477028</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Entrepreneurship Talent Project of Qin Chuang Yuan</institution></institution-wrap>
+</funding-source><award-id>QCYRCXM2023–115</award-id></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Fundamental Research Funds for the Central Universities</institution><institution-id institution-id-type="DOI">10.13039/501100012226</institution-id></institution-wrap>
+</funding-source><award-id>ZYTS25080</award-id><award-id>ZYTS25083</award-id><award-id>GK202505029</award-id></award-group></funding-group><counts><page-count count="11"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec5"><title>Introduction</title><p>Cancer has become the first reason for death in the world with the increase of its morbidity and mortal [<xref rid="ref1" ref-type="bibr">1</xref>]. Advances in cancer treatment have significantly improved patient survival rates and quality of life. However, patients receiving pharmacological treatment frequently develop clinically significant drug resistance, substantially diminishing therapeutic efficacy and potentially triggering tumor recurrence and metastasis, culminating in treatment failure [<xref rid="ref2" ref-type="bibr">2</xref>]. MicroRNAs (miRNAs) are a class of small non-coding RNA molecules that play pivotal roles in regulating gene expression [<xref rid="ref3" ref-type="bibr">3</xref>]. Recent studies have clarified the critical roles of miRNAs in cancer pathogenesis, and demonstrated the potential of miRNAs as therapeutic targets and regulators of drug resistance [<xref rid="ref4" ref-type="bibr">4</xref>]. For example, recent evidence indicates that miRNA-93 modulates gemcitabine resistance in pancreatic cancer cells through regulation of the PTEN/PI3K/Akt signaling axis [<xref rid="ref5" ref-type="bibr">5</xref>]. Accurately predicting miRNA-drug resistance association is critical, as it not only optimizes the design of miRNA-targeted therapies but also provides key guidance for both basic and clinical research [<xref rid="ref6" ref-type="bibr">6</xref>]. However, conventional wet-lab approaches for investigating the association are time-consuming and labour-intensive. Thus, developing computational approaches to accurately and effectively predict miRNA-drug resistance associations has become an urgent need in current research.</p><p>In recent years, deep learning and graph neural network based methods have emerged as prominent tools for molecular association prediction, such as predictions for noncoding RNA-disease associations [<xref rid="ref7" ref-type="bibr">7–9</xref>], drug-disease associations [<xref rid="ref10" ref-type="bibr">10</xref>, <xref rid="ref11" ref-type="bibr">11</xref>] and noncoding RNA-drug associations [<xref rid="ref12" ref-type="bibr">12–14</xref>]. The existing methods can be primarily categorized into three groups: Graph learning-based methods, Deep learning-based methods and Graph contrastive framework-based methods. (i) Graph-learning-based methods explicitly model biological systems as graphs, enabling the direct capture of complex topological structures, neighborhood relationships, and dependency pathways among biological entities. Their effectiveness, nevertheless, may be influenced by the accuracy and completeness of the initially constructed biological network. Graph learning-based methods include: SubKNet, which leverages subgraph extraction and diversity-regularized graph filters for node-pair representation learning [<xref rid="ref15" ref-type="bibr">15</xref>]; GAM-MDR, which integrates a Graph Autoencoder (GAE) with random path masking techniques to predict potential miRNA-drug resistance association [<xref rid="ref16" ref-type="bibr">16</xref>]; GraphCDD, which integrates multimodal graph neural networks with heterogeneous data to learn node representations for predictive modelling [<xref rid="ref17" ref-type="bibr">17</xref>]; and HBNMM, which combines graph attention networks (GATs) with multi-task learning to predict multiple bio-entity association [<xref rid="ref18" ref-type="bibr">18</xref>]. (ii) Deep learning-based approaches are capable of automatically learning hierarchical feature representations from complex data. In bio-entity association prediction, however, the limited availability of known positive associations may pose challenges for model generalization and increase the risk of overfitting. DLST-MDA, which employs attribute information of miRNAs and drugs for prediction, diverging from conventional dependency on interaction graph data [<xref rid="ref19" ref-type="bibr">19</xref>]; and DeepLDA, which integrates deep neural networks with graph attention to learn lncRNA-drug representations for predicting resistance associations [<xref rid="ref20" ref-type="bibr">20</xref>]. (iii) Graph contrastive learning frameworks learn graph structural representations by maximizing the consistency between different augmented views of the same node or subgraph. Their representation performance is highly sensitive to both the contrastive strategies employed and the quality of the graphs. NDSGCL, which employs graph convolutional network (GCN) on ncRNA-drug bipartite graphs to learn feature representations by integrating local and global neighbors through contrastive learning [<xref rid="ref21" ref-type="bibr">21</xref>]; and AGCLNDA, which employs Light Graph Convolutional Network (LightGCN) to learn vector representations, and incorporates learnable augmented and denoised view generators to address data sparsity and noise issues [<xref rid="ref22" ref-type="bibr">22</xref>].</p><p>Despite these achievements, they have several limitations: (i) Existing methods incorporate complex information from sparse bipartite biological networks, yet fail to integrate intrinsic entity features such as expression profiles of noncoding RNAs and structural features of drugs. Entity features provide biological prior knowledge which compensates for the limitations of sparse topological structure information [<xref rid="ref23" ref-type="bibr">23</xref>, <xref rid="ref24" ref-type="bibr">24</xref>]. (ii) Existing graph learning-based methods overlook the critical role of metapaths in biological network link prediction. Metapaths capture higher-order relational patterns by aggregating multi-hop connections, and discover biologically significant indirect association [<xref rid="ref25" ref-type="bibr">25–27</xref>]. Overall, prevailing computational models exhibit fundamental limitations in integrate intrinsic biomolecular attributes and higher-order semantic patterns, consequently constraining their capacity to uncover biological associations.</p><p>To overcome these limitations, we propose MPHGNN, a heterogeneous GCN architecture for predicting miRNA-drug resistance associations. MPHGNN constructs a heterogeneous biological network to integrate miRNA-gene-drug interactions and multimodal features, including miRNA expression profiles, drug structural descriptors, and gene functional similarities. It consists of two core modules that capture higher-order biological associations at the metapath level and global network patterns. By combining metapath-driven information with global network inferences, MPHGNN can effectively capture both local biological mechanisms and system-level perspectives. Experimental results demonstrate that MPHGNN significantly improves prediction accuracy. Interpretability analyses further reveal that metapaths capture key biological mechanisms underlying potential miRNA-drug resistance associations, while node and edge importance highlights the contributions of different entities and their interactions to the predictions. Our method provides a promising strategy to identify candidate miRNAs from a large set of biomolecules, thereby supporting the study of drug resistance mechanisms, facilitating the identification of novel resistance biomarkers to guide drug selection, and revealing potential therapeutic targets to overcome resistance.</p></sec><sec id="sec6"><title>Materials and method</title><sec id="sec7"><title>Datasets</title><p>To construct heterogenous network, various bio-entity associations were derived from four public sources: (i) miRNA-drug resistance associations from ncRNADrug [<xref rid="ref28" ref-type="bibr">28</xref>], (ii) drug-gene interactions from DrugBank [<xref rid="ref29" ref-type="bibr">29</xref>], (iii) miRNA-gene regulations from ENCORI [<xref rid="ref30" ref-type="bibr">30</xref>], and (iv) gene–gene functional linkages from HumanNet [<xref rid="ref31" ref-type="bibr">31</xref>] In addition, miRNA expression and drug structure information were collected from CCLE [<xref rid="ref32" ref-type="bibr">32</xref>] and PubChem [<xref rid="ref33" ref-type="bibr">33</xref>] respectively. Only experimentally validated miRNA-drug associations retrieved from ncRNADrug were retained. To ensure data quality and the completeness of bio-entity attribute information, we excluded miRNAs without corresponding expression profiles, drugs lacking SMILES strings, as well as redundant or ambiguous associations. The resulting network encompasses 7540 experimentally validated miRNA-drug associations, 579 drug-gene associations, 827 miRNA-gene regulatory interactions, and 5069 functional gene–gene linkages. This integrated dataset is formally denoted as <inline-formula><tex-math notation="LaTeX" id="ineq01"><?equation-image-name ineq01.gif?><?equation-image-status READY?><?equation-image-md5 e9ec3667f93cf7babaec9826862707ce?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/e9ec3667f93c/ineq01.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{S}$\end{document}</tex-math></inline-formula>.</p><disp-formula id="deqn01">
+<label>(1)</label>
+<tex-math notation="LaTeX" id="DmEquation1"><?equation-image-name DmEquation1.gif?><?equation-image-status READY?><?equation-image-md5 6a88c26044ee12ffdc2aff5c3aaea47f?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/6a88c26044ee/DmEquation1.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} \mathrm{S}={\mathrm{S}}_{\mathrm{independent}}\cup{\mathrm{S}}_{\mathrm{benchmark}}, \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq02"><?equation-image-name ineq02.gif?><?equation-image-status READY?><?equation-image-md5 3c97400fa43e383c707a77bf62b12d6c?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/3c97400fa43e/ineq02.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathrm{S}}_{\mathrm{independent}}$\end{document}</tex-math></inline-formula> represents independent testing set, which is constituted by positive samples and negative samples at a 1: 2 ratio to evaluate different methods. The benchmark set <inline-formula><tex-math notation="LaTeX" id="ineq03"><?equation-image-name ineq03.gif?><?equation-image-status READY?><?equation-image-md5 cd03e56d36872722e0b8f2ef5920be04?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/cd03e56d3687/ineq03.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{S}_{\mathrm{benchmark}}$\end{document}</tex-math></inline-formula> is constructed to standardize model train and can be denoted by:</p><disp-formula id="deqn02">
+<label>(2)</label>
+<tex-math notation="LaTeX" id="DmEquation2"><?equation-image-name DmEquation2.gif?><?equation-image-status READY?><?equation-image-md5 4322a148e8f4cffed0b7cc5ec251176b?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/4322a148e8f4/DmEquation2.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathrm{S}}_{\mathrm{benchmark}}={\mathrm{S}}_{\mathrm{train}}\cup{\mathrm{S}}_{\mathrm{validation}}, \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq04"><?equation-image-name ineq04.gif?><?equation-image-status READY?><?equation-image-md5 cd03e56d36872722e0b8f2ef5920be04?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/cd03e56d3687/ineq04.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathrm{S}}_{\mathrm{benchmark}}$\end{document}</tex-math></inline-formula> were partitioned into five folds, with four folds constituting <inline-formula><tex-math notation="LaTeX" id="ineq05"><?equation-image-name ineq05.gif?><?equation-image-status READY?><?equation-image-md5 cb7dcba2abe0e3c199a5cad36d4088f5?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/cb7dcba2abe0/ineq05.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{S}_{\mathrm{train}}$\end{document}</tex-math></inline-formula> for model train and the remaining fold forming <inline-formula><tex-math notation="LaTeX" id="ineq06"><?equation-image-name ineq06.gif?><?equation-image-status READY?><?equation-image-md5 e764d4d80f4463dd27a7cee6b9567107?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/e764d4d80f44/ineq06.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathrm{S}}_{\mathrm{validation}}$\end{document}</tex-math></inline-formula> for validation. Both <inline-formula><tex-math notation="LaTeX" id="ineq07"><?equation-image-name ineq07.gif?><?equation-image-status READY?><?equation-image-md5 cb7dcba2abe0e3c199a5cad36d4088f5?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/cb7dcba2abe0/ineq07.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathrm{S}}_{\mathrm{train}}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq08"><?equation-image-name ineq08.gif?><?equation-image-status READY?><?equation-image-md5 e764d4d80f4463dd27a7cee6b9567107?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/e764d4d80f44/ineq08.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathrm{S}}_{\mathrm{validation}}$\end{document}</tex-math></inline-formula> contain positive samples and an equal number of randomly drawn negative samples, ensuring balance. The datasets can be downloaded from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/Gtaizu/MPHGNN" ext-link-type="uri">https://github.com/Gtaizu/MPHGNN</ext-link>.</p></sec><sec id="sec8"><title>Method overview</title><p>The framework of MPHGNN, as shown in <xref rid="f1" ref-type="fig">Figure 1</xref>, has five main components: heterogeneous network construction, metapath generator, node aggregator, metapath embedding projector, and graph autoencoder.</p><fig position="float" id="f1" orientation="portrait"><label>Figure 1</label><caption><p>Overall framework of MPHGNN. (a) Heterogeneous network construction. The heterogeneous network is constructed with miRNA expression patterns, drug structural descriptors, and gene similarity, and the miRNA-drug-gene association network. (b) Main modules of MPHGNN: Metapath generator constructs path &lt;miRNA ⇔ gene ⇔ gene ⇔ drug&gt; by using validated miRNA-drug resistance associations and heterogeneous network. Node aggregator aggregates node embeddings within the metapath structure to construct representations of meta path instance. Metapath embedding projector uses an attention mechanism to obtain and update the representations of metapath. Graph autoencoder utilizes GNN encoder and MLP decoder to reconstruct the miRNA-drug resistance associations. Finally, the metapath-level-predictor and global-level-predictor relevance scores are aggregated to predict miRNA-drug resistance associations.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbag013f1.jpg"><?image-name bbag013f1.jpg?><?image-size 82347?><?image-md5 bba42624555e1d8d967faea72d67cba2?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 2710?><?image-original-width 4000?><?image-scaled-height 542?><?image-scaled-width 800?><?image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/bba42624555e/bbag013f1.jpg?><?thumb-name bbag013f1.gif?><?thumb-size 4680?><?thumb-md5 18b3492f52988a6f01b48fa4ae100b15?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 118?><?thumb-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/18b3492f5298/bbag013f1.gif?><alt-text>Alt text: Schematic diagram of the MPHGNN framework. The figure contains two panels: (a) a heterogeneous network integrating miRNA expression data, drug structural features, gene similarity, and miRNA–drug–gene associations; and (b) a model architecture illustrating metapath generation, node aggregation along miRNA–gene–gene–drug paths, attention-based metapath embedding projection, a graph autoencoder with GNN encoder and MLP decoder, and prediction modules that combine metapath-level and global-level scores to infer miRNA–drug resistance associations.</alt-text></graphic></fig></sec><sec id="sec9"><title>Heterogeneous network construction</title><sec id="sec10"><title>miRNA expression feature</title><p>For pathological miRNA characterization, we initialize miRNA node features by using expression profiles derived from 938 cancer cell lines in CCLE database. The miRNA expression feature <inline-formula><tex-math notation="LaTeX" id="ineq09"><?equation-image-name ineq09.gif?><?equation-image-status READY?><?equation-image-md5 99d5d2b168ba77a83265f6335c8abf81?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/99d5d2b168ba/ineq09.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}_m$\end{document}</tex-math></inline-formula> is as follows:</p><disp-formula id="deqn03">
+<label>(3)</label>
+<tex-math notation="LaTeX" id="DmEquation3"><?equation-image-name DmEquation3.gif?><?equation-image-status READY?><?equation-image-md5 106dc30df8e8b435488546cae415db1e?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/106dc30df8e8/DmEquation3.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{H}}_m=\left[{h}_1,{h}_2,\cdots, {h}_n\right], \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq10"><?equation-image-name ineq10.gif?><?equation-image-status READY?><?equation-image-md5 2cacb39319c637dd8f8ca63d5222e3d7?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/2cacb39319c6/ineq10.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${h}_i$\end{document}</tex-math></inline-formula> denotes the expression vector of the <italic toggle="yes">i</italic>-th miRNA across cancer cell lines.</p></sec><sec id="sec11"><title>Drug structure feature</title><p>The molecular structure of a compound mainly determines its biological activity, and computational analysis of compound similarity requires the use of structural fingerprints as quantitative descriptors. Structural data in SMILES format were acquired from PubChem. We derived drug structural representations with ChemBERTa [<xref rid="ref34" ref-type="bibr">34</xref>] through multi-task regression and masked language modeling, thereby capturing transferable chemical semantics. This process can be represented by:</p><disp-formula id="deqn04">
+<label>(4)</label>
+<tex-math notation="LaTeX" id="DmEquation4"><?equation-image-name DmEquation4.gif?><?equation-image-status READY?><?equation-image-md5 47103bbb186780ee77328335ee0aadcc?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/47103bbb1867/DmEquation4.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{H}}_d^l=\mathrm{ChemBERTa}\left({\mathbf{H}}_d^{l-1}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq11"><?equation-image-name ineq11.gif?><?equation-image-status READY?><?equation-image-md5 fdf60a467c6ca917dd5f3832b64b332b?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/fdf60a467c6c/ineq11.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}_d^0$\end{document}</tex-math></inline-formula> denotes the initial embedding matrix of drug molecules, and each column <inline-formula><tex-math notation="LaTeX" id="ineq12"><?equation-image-name ineq12.gif?><?equation-image-status READY?><?equation-image-md5 157ec946da902cc48305f5ef8eec899a?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/157ec946da90/ineq12.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${h}_i^0$\end{document}</tex-math></inline-formula> is the vector representation of the <italic toggle="yes">i</italic>-th drug’s SMILES string. The initial node feature matrix <inline-formula><tex-math notation="LaTeX" id="ineq13"><?equation-image-name ineq13.gif?><?equation-image-status READY?><?equation-image-md5 1be88420d508eeaa8c36f21453c82d34?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/1be88420d508/ineq13.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}^{G(0)}$\end{document}</tex-math></inline-formula> is obtained by concatenating the miRNA expression feature <inline-formula><tex-math notation="LaTeX" id="ineq14"><?equation-image-name ineq14.gif?><?equation-image-status READY?><?equation-image-md5 99d5d2b168ba77a83265f6335c8abf81?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/99d5d2b168ba/ineq14.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}_m$\end{document}</tex-math></inline-formula> and the drug structure feature <inline-formula><tex-math notation="LaTeX" id="ineq15"><?equation-image-name ineq15.gif?><?equation-image-status READY?><?equation-image-md5 12d76a869e620ed38db7cc347f484e8c?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/12d76a869e62/ineq15.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}_d^l$\end{document}</tex-math></inline-formula>.</p></sec><sec id="sec12"><title>Gene similarity feature</title><p>To capture the complex nonlinear interactions between miRNAs and drugs, we introduced gene similarity features derived from aggregated miRNA-gene and drug-gene association embeddings. This approach essentially projects both miRNA-mediated gene regulation and drug-target interactions into a unified gene space, to construct latent miRNA-drug connections. This process can be represented as:</p><disp-formula id="deqn05">
+<label>(5)</label>
+<tex-math notation="LaTeX" id="DmEquation5"><?equation-image-name DmEquation5.gif?><?equation-image-status READY?><?equation-image-md5 36d26e213b5363e91ab835ba0966ee38?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/36d26e213b53/DmEquation5.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{H}}_g=\mathrm{GAT}\left(\left[{\mathbf{X}}_{m-g}\Big\Vert{\mathbf{X}}_{d-g}\right],{\mathbf{E}}_{g-g}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq16"><?equation-image-name ineq16.gif?><?equation-image-status READY?><?equation-image-md5 cd1d3fb52c38d1b3af18e340c066f2ce?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/cd1d3fb52c38/ineq16.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{X}}_{m-g}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq17"><?equation-image-name ineq17.gif?><?equation-image-status READY?><?equation-image-md5 b16829199fa2165020151f989cd17ee0?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/b16829199fa2/ineq17.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{X}}_{d-g}$\end{document}</tex-math></inline-formula> denote miRNA-gene association embeddings and drug-gene association embeddings, respectively. <inline-formula><tex-math notation="LaTeX" id="ineq18"><?equation-image-name ineq18.gif?><?equation-image-status READY?><?equation-image-md5 042c678f428fc6141232e717bca372a3?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/042c678f428f/ineq18.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{E}}_{g-g}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq19"><?equation-image-name ineq19.gif?><?equation-image-status READY?><?equation-image-md5 ffe6eccbee7d0eb2581ce59208113a17?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/ffe6eccbee7d/ineq19.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{GAT}\left(\cdot \right)$\end{document}</tex-math></inline-formula> are respectively the edge set of gene–gene interactions and the GAN [<xref rid="ref35" ref-type="bibr">35</xref>]. The GCN was used to extract miRNA-gene and drug-gene association embeddings, and can be briefly defined as:</p><disp-formula id="deqn06">
+<label>(6)</label>
+<tex-math notation="LaTeX" id="DmEquation6"><?equation-image-name DmEquation6.gif?><?equation-image-status READY?><?equation-image-md5 5a47582f61f99b5fd49ae6e49416bf15?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/5a47582f61f9/DmEquation6.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{X}}_{m-g}=\mathrm{GCN}\left({\mathbf{E}}_{m-g}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><disp-formula id="deqn07">
+<label>(7)</label>
+<tex-math notation="LaTeX" id="DmEquation7"><?equation-image-name DmEquation7.gif?><?equation-image-status READY?><?equation-image-md5 64e4bd333840a0ba552e3c1448a49769?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/64e4bd333840/DmEquation7.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{X}}_{d-g}=\mathrm{GCN}\left({\mathbf{E}}_{d-g}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq20"><?equation-image-name ineq20.gif?><?equation-image-status READY?><?equation-image-md5 8b417811951e944b1f683fa168ae4c41?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/8b417811951e/ineq20.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{E}}_{m-g}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq21"><?equation-image-name ineq21.gif?><?equation-image-status READY?><?equation-image-md5 755573de354f0a0acc513cc3da5369a6?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/755573de354f/ineq21.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{E}}_{d-g}$\end{document}</tex-math></inline-formula>represent the edge sets of miRNA-gene and drug-gene interactions, respectively.</p></sec></sec><sec id="sec13"><title>Metapath-level graph representation</title><sec id="sec14"><title>Metapath generator</title><p>For metapath generation, we leveraged the network topology to construct metapath, which captures multi-hop relational patterns among entity types. We define the metapath pattern as: &lt;miRNA ⇔ gene ⇔ gene ⇔ drug&gt;. The metapath is formulated as &lt; <inline-formula><tex-math notation="LaTeX" id="ineq22"><?equation-image-name ineq22.gif?><?equation-image-status READY?><?equation-image-md5 90e2c213a5b3f15f9208ecb45c9f8eb4?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/90e2c213a5b3/ineq22.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${m}_i-{g}_n-{g}_m-{d}_j$\end{document}</tex-math></inline-formula>&gt;, where validated miRNA-drug resistance associations as &lt;<inline-formula><tex-math notation="LaTeX" id="ineq23"><?equation-image-name ineq23.gif?><?equation-image-status READY?><?equation-image-md5 4741e7b844a8d23338fb520e74a84d0d?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/4741e7b844a8/ineq23.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${m}_i-{d}_j$\end{document}</tex-math></inline-formula>&gt;, with intermediate gene nodes <inline-formula><tex-math notation="LaTeX" id="ineq24"><?equation-image-name ineq24.gif?><?equation-image-status READY?><?equation-image-md5 d3572bd8af723a1db7c603d78090eca1?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/d3572bd8af72/ineq24.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${g}_n$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq25"><?equation-image-name ineq25.gif?><?equation-image-status READY?><?equation-image-md5 f5b8e7b7166cb7d8a4a9061be4bc6204?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f5b8e7b7166c/ineq25.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${g}_m$\end{document}</tex-math></inline-formula> sampled from the neighbourhood node sets <inline-formula><tex-math notation="LaTeX" id="ineq26"><?equation-image-name ineq26.gif?><?equation-image-status READY?><?equation-image-md5 89d4fda1733458d921605c47551add22?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/89d4fda17334/ineq26.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${N}_{m_i}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq27"><?equation-image-name ineq27.gif?><?equation-image-status READY?><?equation-image-md5 0524e93e5ba0cbc951f2be52776bb8fb?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/0524e93e5ba0/ineq27.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${N}_{d_j}$\end{document}</tex-math></inline-formula> respectively. This process can be represented as:</p><disp-formula id="deqn08">
+<label>(8)</label>
+<tex-math notation="LaTeX" id="DmEquation8"><?equation-image-name DmEquation8.gif?><?equation-image-status READY?><?equation-image-md5 4b0ea22fee6f3a271d152ed9d0fa1252?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/4b0ea22fee6f/DmEquation8.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*}
+\rho =\left[{m}_i\ {g}_n\ {g}_m\ {d}_j\right],\forall{g}_n\in{{N}_{m_i}}\, and\ {\forall{g}_m}\in{N}_{d_j}.
+\end{equation*}\end{document}</tex-math>
+</disp-formula></sec><sec id="sec15"><title>Node aggregator</title><p>Following metapath generation, we computed the metapath-level representation <inline-formula><tex-math notation="LaTeX" id="ineq28"><?equation-image-name ineq28.gif?><?equation-image-status READY?><?equation-image-md5 0e976c593098b351e6d6a986e1c31c38?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/0e976c593098/ineq28.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}_{m_i-{d}_j}$\end{document}</tex-math></inline-formula>of the miRNA-drug instance <inline-formula><tex-math notation="LaTeX" id="ineq29"><?equation-image-name ineq29.gif?><?equation-image-status READY?><?equation-image-md5 4741e7b844a8d23338fb520e74a84d0d?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/4741e7b844a8/ineq29.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${m}_i-{d}_j$\end{document}</tex-math></inline-formula> by aggregating node embeddings along the metapath.</p><disp-formula id="deqn09">
+<label>(9)</label>
+<tex-math notation="LaTeX" id="DmEquation9"><?equation-image-name DmEquation9.gif?><?equation-image-status READY?><?equation-image-md5 f573c9df4418a7f095e1b00977a486e2?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f573c9df4418/DmEquation9.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{eqnarray*}
+{\mathbf{H}}_{m_i-{d}_j}=
+\begin{bmatrix}{h}_{m_i}\Big\Vert {h}_{g_n}\Big\Vert {h}_{g_m}\ \Big\Vert {h}_{d_j}\\
+{h}_{m_i}\ \Big\Vert \vdots \vdots \Big\Vert {h}_{d_j}\\
+{h}_{m_i}\ \Big\Vert {h}_{g_k}\ \Big\Vert {h}_{g_l}\ \Big\Vert {h}_{d_j}\end{bmatrix},
+\end{eqnarray*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq30"><?equation-image-name ineq30.gif?><?equation-image-status READY?><?equation-image-md5 043c0cbe003391b11420466251277709?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/043c0cbe0033/ineq30.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\Vert$\end{document}</tex-math></inline-formula> represents the concatenation operation, and <inline-formula><tex-math notation="LaTeX" id="ineq31"><?equation-image-name ineq31.gif?><?equation-image-status READY?><?equation-image-md5 abc829e46075658fccdce0611ebbef57?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/abc829e46075/ineq31.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${h}_{m_i}$\end{document}</tex-math></inline-formula> denotes the feature vector of the <italic toggle="yes">i</italic>-th miRNA. Similarly, <inline-formula><tex-math notation="LaTeX" id="ineq32"><?equation-image-name ineq32.gif?><?equation-image-status READY?><?equation-image-md5 7b6f04784acaf303cdca3677060bec4d?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/7b6f04784aca/ineq32.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${h}_{g_n}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq33"><?equation-image-name ineq33.gif?><?equation-image-status READY?><?equation-image-md5 962a480c019642ed7bfe8025cbf8f8fc?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/962a480c0196/ineq33.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${h}_{d_j}$\end{document}</tex-math></inline-formula> denote the feature vector of the <italic toggle="yes">n</italic>-th gene and the <italic toggle="yes">j</italic>-th drug, respectively. We aggregated and updated the miRNA-drug instance representations by aggregator. Given a metapath &lt; <inline-formula><tex-math notation="LaTeX" id="ineq34"><?equation-image-name ineq34.gif?><?equation-image-status READY?><?equation-image-md5 90e2c213a5b3f15f9208ecb45c9f8eb4?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/90e2c213a5b3/ineq34.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${m}_i-{g}_n-{g}_m-{d}_j$\end{document}</tex-math></inline-formula>&gt;, the metapath can be decomposed into two direction: &lt;<inline-formula><tex-math notation="LaTeX" id="ineq35"><?equation-image-name ineq35.gif?><?equation-image-status READY?><?equation-image-md5 7aedad9155a4d5fd0e62239686eb1983?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/7aedad9155a4/ineq35.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${m}_i\to{g}_n\to{g}_m\to{d}_j$\end{document}</tex-math></inline-formula>&gt; and &lt;<inline-formula><tex-math notation="LaTeX" id="ineq36"><?equation-image-name ineq36.gif?><?equation-image-status READY?><?equation-image-md5 befd2e58100e7c4cf8e32d581dd76e26?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/befd2e58100e/ineq36.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${d}_j\to{g}_m\to{g}_n\to{m}_i$\end{document}</tex-math></inline-formula>&gt;. Distinct information was captured by aggregating node embeddings along different directional metapths. The representations of two directional metapaths <inline-formula><tex-math notation="LaTeX" id="ineq37"><?equation-image-name ineq37.gif?><?equation-image-status READY?><?equation-image-md5 af96ab6a106fa4abed7930b7c1d6acf0?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/af96ab6a106f/ineq37.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}_{m_i\to{g}_n\to{g}_m\to{d}_j}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq38"><?equation-image-name ineq38.gif?><?equation-image-status READY?><?equation-image-md5 ab5f01ed31e1c2a61816ab97a4e5e919?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/ab5f01ed31e1/ineq38.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}_{d_j\to{g}_m\to{g}_n\to{m}_i}$\end{document}</tex-math></inline-formula> are obtained as:</p><disp-formula id="deqn10">
+<label>(10)</label>
+<tex-math notation="LaTeX" id="DmEquation10"><?equation-image-name DmEquation10.gif?><?equation-image-status READY?><?equation-image-md5 7fbf8486e06ec65aa2c17da213bab32d?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/7fbf8486e06e/DmEquation10.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{H}}_{m_i\to{g}_n\to{g}_m\to{d}_j}=\mathrm{Mean}\left(\mathrm{Mean}\left(\mathrm{Linear}\left(\mathrm{Mean}\left({h}_{m_i},{h}_{g_n}\right)\right),{h}_{g_m}\right),{h}_{d_j}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><disp-formula id="deqn11">
+<label>(11)</label>
+<tex-math notation="LaTeX" id="DmEquation11"><?equation-image-name DmEquation11.gif?><?equation-image-status READY?><?equation-image-md5 7eac476a930fa85311106ee012519216?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/7eac476a930f/DmEquation11.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{H}}_{d_j\to{g}_m\to{g}_n\to{m}_i}=\mathrm{Mean}\left(\mathrm{Mean}\left(\mathrm{Linear}\left(\mathrm{Mean}\left({h}_{d_j},{h}_{g_m}\right)\right),{h}_{g_n}\right),{h}_{m_i}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq39"><?equation-image-name ineq39.gif?><?equation-image-status READY?><?equation-image-md5 126c3f51f40217ee688e28dc06902316?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/126c3f51f402/ineq39.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{Mean}\left(\cdot \right)$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq40"><?equation-image-name ineq40.gif?><?equation-image-status READY?><?equation-image-md5 855df04545d097ff5628c50e50550d53?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/855df04545d0/ineq40.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{Linear}\left(\cdot \right)$\end{document}</tex-math></inline-formula> represent the mean operation and the linear transformation operation, respectively. Then, we can obtain the metapath-level representation by concatenating the two directed metapaths representations as:</p><disp-formula id="deqn12">
+<label>(12)</label>
+<tex-math notation="LaTeX" id="DmEquation12"><?equation-image-name DmEquation12.gif?><?equation-image-status READY?><?equation-image-md5 1841ac4578d4011af200c5fd47ef3ac7?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/1841ac4578d4/DmEquation12.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*}
+{\mathbf{H}}_{m_i-{d}_j}^{\rho }=\left[\begin{array}{@{}c@{}}{\mathbf{H}}_{m_i\to{g}_n\to{g}_m\to{d}_j}\Big\Vert {\mathbf{H}}_{d_j\to{g}_m\to{g}_n\to{m}_i}\\
+\vdots\\
+{\mathbf{H}}_{m_i\to{g}_k\to{g}_l\to{d}_j}\ \Big\Vert {\mathbf{H}}_{d_j\to{g}_l\to{g}_k\to{m}_i}\end{array}\right]\!.
+\end{equation*}\end{document}</tex-math>
+</disp-formula></sec><sec id="sec16"><title>Metapath embedding projector</title><p>The attention mechanism dynamically weights and aggregates metapath-level representation based on their learned importance. To enhance the metapath-level representation of <inline-formula><tex-math notation="LaTeX" id="DmEquation13"><?equation-image-name DmEquation13.gif?><?equation-image-status READY?><?equation-image-md5 4741e7b844a8d23338fb520e74a84d0d?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/4741e7b844a8/DmEquation13.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$ {m}_i-{d}_j $\end{document}</tex-math></inline-formula>, metapath embedding projector used an attention mechanism to obtain final metapath-level representation <inline-formula><tex-math notation="LaTeX" id="DmEquation14"><?equation-image-name DmEquation14.gif?><?equation-image-status READY?><?equation-image-md5 70a01556f20fda362d04b07c8d33eccb?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/70a01556f20f/DmEquation14.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$ {\mathbf{H}}_{m_i-{d}_j}^M $\end{document}</tex-math></inline-formula> by</p><disp-formula id="deqn14">
+<label>(13)</label>
+<tex-math notation="LaTeX" id="DmEquation15"><?equation-image-name DmEquation15.gif?><?equation-image-status READY?><?equation-image-md5 352573c0126f4028be7325865ca298f5?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/352573c0126f/DmEquation15.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{H}}_{m_i-{d}_j}^M=\mathrm{Attentional}\left({\mathbf{H}}_{m_i-{d}_j}^{\rho },{\mathbf{W}}^{Attn},{\mathbf{q}}^{Attn}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq41"><?equation-image-name ineq41.gif?><?equation-image-status READY?><?equation-image-md5 54a3ed598e7a4e1ce685bc9aaa9b6026?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/54a3ed598e7a/ineq41.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{q}}^{Attn}$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq42"><?equation-image-name ineq42.gif?><?equation-image-status READY?><?equation-image-md5 097151515463926ba64b349e876984b6?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/097151515463/ineq42.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{W}}^{Attn}$\end{document}</tex-math></inline-formula> denote learnable weight matrices, and <inline-formula><tex-math notation="LaTeX" id="ineq43"><?equation-image-name ineq43.gif?><?equation-image-status READY?><?equation-image-md5 848401126b0fb6735f6570a245b0ddc5?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/848401126b0f/ineq43.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{Attentional}\left(\cdot \right)$\end{document}</tex-math></inline-formula> denote the attention operation. To predict the probabilities of <inline-formula><tex-math notation="LaTeX" id="ineq44"><?equation-image-name ineq44.gif?><?equation-image-status READY?><?equation-image-md5 4741e7b844a8d23338fb520e74a84d0d?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/4741e7b844a8/ineq44.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${m}_i-{d}_j$\end{document}</tex-math></inline-formula> association, we used the inner product between the miRNA embedding and the drug embedding, followed by a linear transformation layer. The matrix <inline-formula><tex-math notation="LaTeX" id="ineq45"><?equation-image-name ineq45.gif?><?equation-image-status READY?><?equation-image-md5 c361b60b75eb6a39b206f60a3665d4e2?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/c361b60b75eb/ineq45.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{A}}_{m_i-{d}_j}^M$\end{document}</tex-math></inline-formula> of association probability is:</p><disp-formula id="deqn15">
+<label>(14)</label>
+<tex-math notation="LaTeX" id="DmEquation16"><?equation-image-name DmEquation16.gif?><?equation-image-status READY?><?equation-image-md5 af88e46c17e581bcc8111852083afc02?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/af88e46c17e5/DmEquation16.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{A}}_{m_i-{d}_j}^M=\left[\begin{array}{@{}c@{}}{\mathbf{A}}_1\\{}\vdots \\{}{\mathbf{A}}_N\end{array}\right]=\left[\begin{array}{@{}c@{}}\sigma \left({\mathbf{H}}_{m_i\to{g}_n\to{g}_m\to{d}_j}\mathbf{W}{\mathbf{H}}_{d_j\to{g}_m\to{g}_n\to{m}_i}^{\mathbf{T}}\right)\\{}\vdots \\{}\sigma \left({\mathbf{H}}_{m_i\to{g}_k\to{g}_l\to{d}_j}\mathbf{W}{\mathbf{H}}_{d_j\to{g}_k\to{g}_l\to{m}_i}^{\mathbf{T}}\right)\end{array}\right], \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq46"><?equation-image-name ineq46.gif?><?equation-image-status READY?><?equation-image-md5 8871f1808fcc7b653512b2d055ca5201?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/8871f1808fcc/ineq46.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\sigma \left(\cdot \right)$\end{document}</tex-math></inline-formula> represents the activation function.</p></sec></sec><sec id="sec17"><title>Global-level graph representation</title><sec id="sec18"><title>GNN encoder</title><p>GNNs inherently capture the topological structure of graph data. GCN demonstrate strong performance in semi-supervised learning. Among various GNN variants, we selected GCN as the encoder. GCN employs graph convolution operations to perform feature propagation, neighborhood aggregation, and iterative updating of node representation in the miRNA-drug network. The (<italic toggle="yes">l</italic> + 1)-th layer representation can be obtained by:</p><disp-formula id="deqn16">
+<label>(15)</label>
+<tex-math notation="LaTeX" id="DmEquation17"><?equation-image-name DmEquation17.gif?><?equation-image-status READY?><?equation-image-md5 35ef0d4af1c0e32c084f4e3b5e5ae164?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/35ef0d4af1c0/DmEquation17.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{H}}^{G\left(l+1\right)}=\sigma \left(\hat{\mathbf{A}}{\mathbf{H}}^{G(l)}{\mathbf{W}}^{(l)}\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq47"><?equation-image-name ineq47.gif?><?equation-image-status READY?><?equation-image-md5 2aabd379ce4aada1c5e60e331efa0786?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/2aabd379ce4a/ineq47.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\sigma$\end{document}</tex-math></inline-formula> is the activation function, <inline-formula><tex-math notation="LaTeX" id="ineq48"><?equation-image-name ineq48.gif?><?equation-image-status READY?><?equation-image-md5 0e3cc60a12612307422b8d5cd54eb0c2?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/0e3cc60a1261/ineq48.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}^{G(l)}$\end{document}</tex-math></inline-formula> represents the node feature matrix of the <italic toggle="yes">l</italic>-th layer, and <inline-formula><tex-math notation="LaTeX" id="ineq49"><?equation-image-name ineq49.gif?><?equation-image-status READY?><?equation-image-md5 dca515b0640e94fa55f69199adb15f65?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/dca515b0640e/ineq49.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{W}}^{(l)}$\end{document}</tex-math></inline-formula> denotes the trainable weight matrix for layer transformation. The initial node feature matrix <inline-formula><tex-math notation="LaTeX" id="ineq50"><?equation-image-name ineq50.gif?><?equation-image-status READY?><?equation-image-md5 1be88420d508eeaa8c36f21453c82d34?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/1be88420d508/ineq50.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{H}}^{G(0)}$\end{document}</tex-math></inline-formula> is given by the input feature matrix. The normalized adjacency matrix <inline-formula><tex-math notation="LaTeX" id="ineq51"><?equation-image-name ineq51.gif?><?equation-image-status READY?><?equation-image-md5 5ccc20dd3b644c13a53547445db7f6f1?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/5ccc20dd3b64/ineq51.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\hat{\mathbf{A}}$\end{document}</tex-math></inline-formula> is computed by:</p><disp-formula id="deqn17">
+<label>(16)</label>
+<tex-math notation="LaTeX" id="DmEquation18"><?equation-image-name DmEquation18.gif?><?equation-image-status READY?><?equation-image-md5 8fb8157c124138e3e48f7f23c268d61c?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/8fb8157c1241/DmEquation18.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} \hat{\mathbf{A}}={\overset{\sim }{\mathbf{D}}}^{-\frac{1}{2}}\overset{\sim }{\mathbf{A}}{\overset{\sim }{\mathbf{D}}}^{-\frac{1}{2}}, \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq52"><?equation-image-name ineq52.gif?><?equation-image-status READY?><?equation-image-md5 16dadb8a1ed9bb1064db41a0c74cb175?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/16dadb8a1ed9/ineq52.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\overset{\sim }{\mathbf{A}}$\end{document}</tex-math></inline-formula> represents the adjacency matrix with self-loops, <inline-formula><tex-math notation="LaTeX" id="ineq53"><?equation-image-name ineq53.gif?><?equation-image-status READY?><?equation-image-md5 c751a0df3468808a36d2de2e5ed6d4d5?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/c751a0df3468/ineq53.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\overset{\sim }{\mathbf{D}}$\end{document}</tex-math></inline-formula> is corresponding degree matrix where <inline-formula><tex-math notation="LaTeX" id="ineq54"><?equation-image-name ineq54.gif?><?equation-image-status READY?><?equation-image-md5 156a9163a07e2be5026e05988059c4ca?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/156a9163a07e/ineq54.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\overset{\sim }{\mathbf{D}}}_{ii}={\sum}_j{\overset{\sim }{\mathbf{A}}}_{ij}$\end{document}</tex-math></inline-formula>. The GCN encoder firstly averages the neighbour node features. Then a learnable linear transformation is used to the combined features. Finally, an activation function is introduced to updated node representations that capture global patterns.</p></sec><sec id="sec19"><title>Edge decoder</title><p>Edge decoder employs a multilayer perception (MLP) decoder to reconstruct edges in miRNA-drug interaction networks. Following node feature extraction from GCN encoder, the model computes element-wise Hadamard product for miRNA-drug pair. This process can be represented as:</p><disp-formula id="deqn18">
+<label>(17)</label>
+<tex-math notation="LaTeX" id="DmEquation19"><?equation-image-name DmEquation19.gif?><?equation-image-status READY?><?equation-image-md5 4485137ca74016cf8e889aadc99c6abe?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/4485137ca740/DmEquation19.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{A}}_{m_i-{d}_j}^G=\mathrm{Sigmoid}\left(\mathrm{MLP}\left({\boldsymbol{h}}_{m_i}^G,{\boldsymbol{h}}_{d_j}^G\right)\right), \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <inline-formula><tex-math notation="LaTeX" id="ineq55"><?equation-image-name ineq55.gif?><?equation-image-status READY?><?equation-image-md5 211385f4f0f5cb03d5c6b9363db835fa?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/211385f4f0f5/ineq55.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{Sigmoid}\left(\cdot \right)$\end{document}</tex-math></inline-formula> denotes the Sigmoid activation function, <inline-formula><tex-math notation="LaTeX" id="ineq56"><?equation-image-name ineq56.gif?><?equation-image-status READY?><?equation-image-md5 d1b0ef8140f8903c518c35b0fe46baaa?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/d1b0ef8140f8/ineq56.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${{h}}_{m_i}^G$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq57"><?equation-image-name ineq57.gif?><?equation-image-status READY?><?equation-image-md5 6237eab7689266c2ebbea0cbd2f75d71?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/6237eab76892/ineq57.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${{h}}_{d_j}^G$\end{document}</tex-math></inline-formula> represent the feature of miRNA and drug, respectively. The interaction score <inline-formula><tex-math notation="LaTeX" id="ineq58"><?equation-image-name ineq58.gif?><?equation-image-status READY?><?equation-image-md5 91d4276a752651be006d631d7e570d30?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/91d4276a7526/ineq58.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathbf{A}}_{m_i-{d}_j}^G\in \left[0,1\right]$\end{document}</tex-math></inline-formula> is computed through Hadamard product to quantify the miRNA-drug association.</p></sec></sec><sec id="sec20"><title>Model training</title><p>The final miRNA-drug resistance association probability matrix is defined as:</p><disp-formula id="deqn19">
+<label>(18)</label>
+<tex-math notation="LaTeX" id="DmEquation20"><?equation-image-name DmEquation20.gif?><?equation-image-status READY?><?equation-image-md5 582af3fc89a8925e58d25927206198a5?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/582af3fc89a8/DmEquation20.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} {\mathbf{A}}_{m_i-{d}_j}=\mathrm{Mean}\left({\mathbf{A}}_{m_i-{d}_j}^M,{\mathbf{A}}_{m_i-{d}_j}^G\right). \end{equation*}\end{document}</tex-math>
+</disp-formula><p>The binary cross-entropy (BCE) loss function is used to quantify prediction errors by</p><disp-formula id="deqn20">
+<label>(19)</label>
+<tex-math notation="LaTeX" id="DmEquation21"><?equation-image-name DmEquation21.gif?><?equation-image-status READY?><?equation-image-md5 f2f38a2c0c17bd48090044e710e88c26?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f2f38a2c0c17/DmEquation21.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} Loss=\sum_{i=1}^t\sum_{j=1}^p\left[\left(y-1\right)\ast \log \left(1-{\mathbf{A}}_{m_i-{d}_j}\right)-y\ast \log \left({\mathbf{A}}_{m_i-{d}_j}\right)\right], \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <italic toggle="yes">y</italic> denotes the ground-truth label, <italic toggle="yes">t</italic> and <italic toggle="yes">p</italic> denote the numbers of miRNAs and drugs, respectively.</p></sec><sec id="sec21"><title>Performance evaluation</title><p>To comprehensively assess the predictive performance of MPHGNN, we employed multiple widely used evaluation metrics, including the area under the receiver operating characteristic curve (AUC), the area under the precision–recall curve (AUPR), Accuracy (ACC), F1-score (F1), Precision, Matthews Correlation Coefficient (MCC) and Brier score (BS). AUC evaluates the capability of the classifier to distinguish between positive and negative samples. A higher AUC indicates stronger discriminative ability. AUPR emphasizes the balance between precision and recall, reflecting the ability to identify true positive associations. Accuracy measures the proportion of correctly predicted samples among all samples. Precision quantifies the proportion of correctly predicted positive samples among all predicted positive samples. The Brier score measures the agreement between predicted probabilities and true outcomes, providing a balanced assessment of model reliability. BS is defined as:</p><disp-formula id="deqn21">
+<label>(20)</label>
+<tex-math notation="LaTeX" id="DmEquation22"><?equation-image-name DmEquation22.gif?><?equation-image-status READY?><?equation-image-md5 88d9a0e549eaf4b9995002c72d5e6e07?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/88d9a0e549ea/DmEquation22.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} BS=\frac{1}{N}\sum_{i=1}^N{\left({f}_i-{o}_i\right)}^2, \end{equation*}\end{document}</tex-math>
+</disp-formula><p>where <italic toggle="yes">N</italic> denotes the total number of samples, <inline-formula><tex-math notation="LaTeX" id="ineq59"><?equation-image-name ineq59.gif?><?equation-image-status READY?><?equation-image-md5 85e8ba6b0b2aedbd6225f61ab9090aec?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/85e8ba6b0b2a/ineq59.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${f}_i$\end{document}</tex-math></inline-formula> represents the predicted probability of the <italic toggle="yes">i</italic>-th sample, and <inline-formula><tex-math notation="LaTeX" id="ineq60"><?equation-image-name ineq60.gif?><?equation-image-status READY?><?equation-image-md5 db1ed048b98a693164fc13a4e944776f?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/db1ed048b98a/ineq60.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${o}_i$\end{document}</tex-math></inline-formula> denotes the true label of the <italic toggle="yes">i</italic>-th sample. MCC is a balanced metric, defined as:</p><disp-formula id="deqn22">
+<label>(21)</label>
+<tex-math notation="LaTeX" id="DmEquation23"><?equation-image-name DmEquation23.gif?><?equation-image-status READY?><?equation-image-md5 257a2db4e4e1caa4ff5ab8c3b5e98132?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/257a2db4e4e1/DmEquation23.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+\begin{equation*} MCC=\frac{TP\times TN- FP\times FN}{\sqrt{\left( TP+ FP\right)\left( TP+ FN\right)\left( TN+ FP\right)\left( TN+ FN\right)}}. \end{equation*}\end{document}</tex-math>
+</disp-formula></sec></sec><sec id="sec22"><title>Results and discussion</title><sec id="sec23"><title>Parameter analysis</title><p>Four key parameters in MPHGNN including train epochs<italic toggle="yes">,</italic> learning rate, number of GNN layers, and batch size of training samples were selected to evaluate their impact on predictive performance. <xref rid="f2" ref-type="fig">Figure 2</xref> shows the predictive results of MPHGNN with different parameters on the benchmark dataset.</p><fig position="float" id="f2" orientation="portrait"><label>Figure 2</label><caption><p>Parameter analysis of MPHGNN. Figure (a–d) are the variation of AUC and AUPR of MPHGNN on the <inline-formula><tex-math notation="LaTeX" id="ineq61"><?equation-image-name ineq61.gif?><?equation-image-status READY?><?equation-image-md5 e764d4d80f4463dd27a7cee6b9567107?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/e764d4d80f44/ineq61.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{S}_{\mathrm{validation}}$\end{document}</tex-math></inline-formula> with training epochs, GCN layers, learning rates and batch size, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbag013f2.jpg"><?image-name bbag013f2.jpg?><?image-size 39696?><?image-md5 b7160b76401782a20b8e48af5adae19a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 2739?><?image-original-width 3800?><?image-scaled-height 548?><?image-scaled-width 760?><?image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/b7160b764017/bbag013f2.jpg?><?thumb-name bbag013f2.gif?><?thumb-size 2258?><?thumb-md5 cf5aa0166f26d091b55f7473dd940b65?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 110?><?thumb-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/cf5aa0166f26/bbag013f2.gif?><alt-text>Alt Text: Multi-panel line charts illustrating the parameter sensitivity analysis of MPHGNN. Panels (a–d) show variations in AUC and AUPR on the validation dataset as functions of training epochs, number of GCN layers, learning rate, and batch size, respectively.</alt-text></graphic></fig><p>In our training epoch analysis, the number of epochs varied from 10 to 50, and experiment result is illustrated in <xref rid="f2" ref-type="fig">Figure 2a</xref>. From <xref rid="f2" ref-type="fig">Figure 2a</xref>, we can observe that the predictive performance of MPHGNN increases first then decreases with the increasing of training epochs. As shown in <xref rid="f2" ref-type="fig">Figure 2b</xref>, the performance differential across varying number of layers remained within a tight margin of ±0.2%. So, MPHGNN performs robustness to variations of layer. For different learning rate, <xref rid="f2" ref-type="fig">Figure 2c</xref> demonstrates that a large learning rate may induce oscillatory divergence. <xref rid="f2" ref-type="fig">Figure 2d</xref> shows that increasing the batch size from 64 to 256 yields consistent improvements in predictive performance. The larger batches may provide more stable gradient estimates. Finally, we obtained the optimal parameter combination of MPHGNN on the benchmark dataset through grid search, where the training epoch the learning rate, the batch size and the number of GNN layers are 30, 0.0001, 256, and 3, respectively.</p></sec><sec id="sec24"><title>Comparison with other methods</title><p>To evaluate the performance of MPHGNN in predicting miRNA-drug resistance associations, we compared it with five competitive methods: GAM-MDR [<xref rid="ref16" ref-type="bibr">16</xref>], DeepLDA [<xref rid="ref20" ref-type="bibr">20</xref>], AGCLDNA [<xref rid="ref22" ref-type="bibr">22</xref>], NDSGCL [<xref rid="ref21" ref-type="bibr">21</xref>] and SubKNet [<xref rid="ref15" ref-type="bibr">15</xref>].</p><p>GAM-MDR integrates drug molecular structures and miRNA sequences data to predict their associations. It employs a Bernoulli distribution to select initial nodes and using random walks to mask partial paths. A GAE (GNN encoder and MLP decoder) reconstructs the network to learn node embeddings, which are then used to score and predict miRNA-drug resistance associations.</p><p>DeepLDA constructs a similarity network integrating lncRNAs and drugs. It applies GCN to extract features from the lncRNA-drug network, then refines them through GAT to obtain attention-weighted node embeddings, which are ultimately used for association prediction.</p><p>AGCLDNA utilizes LightGCN to extract neighborhood information from the ncRNA-drug bipartite graph. It leverages two learnable view generators, enhancement view generator and denoising view generator jointly create augmented graph perspectives. Through contrastive learning, self-supervised signals are generated to refine the embeddings, and association scores computed as ncRNA-drug embedding inner products.</p><p>NDSGCL leverages graph contrastive learning to predict ncRNA-drug association. The method integrates dual perspectives by constructing local structural neighbourhoods and global semantic neighbourhoods. This dual-view optimizes local and global representations through contrastive learning, preserving their distinctive features while generating refined embeddings for accurate association prediction.</p><p>SubKNet characterizes node roles across varying connection types while harnessing subgraph information sharing. The method leverages subgraph-aware representation learning to capture distinct structural features and graph-based representation to integrate global network topology. The final predictions combine these subgraph-aware and graph-level embeddings.</p><p>All the methods are trained on the benchmark dataset <inline-formula><tex-math notation="LaTeX" id="ineq62"><?equation-image-name ineq62.gif?><?equation-image-status READY?><?equation-image-md5 cd03e56d36872722e0b8f2ef5920be04?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/cd03e56d3687/ineq62.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{S}_{\mathrm{benchmark}}$\end{document}</tex-math></inline-formula> and evaluated on the independent test set <inline-formula><tex-math notation="LaTeX" id="ineq63"><?equation-image-name ineq63.gif?><?equation-image-status READY?><?equation-image-md5 3c97400fa43e383c707a77bf62b12d6c?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/3c97400fa43e/ineq63.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{S}_{\mathrm{independent}}$\end{document}</tex-math></inline-formula>. <xref rid="TB1" ref-type="table">Table 1</xref> and <xref rid="f3" ref-type="fig">Figure 3</xref> show the experiment results. MPHGNN attains the highest scores across most of the evaluation metrics, and its AUC and AUPR values are 0.978 and 0.937, respectively. Compared to the suboptimal method, MPHGNN improves the ACC, F1, BS and MCC by 4.30%, 8.02%, 3.94% and 10.03%, respectively. Notably, MPHGNN achieves the lowest BS among all compared methods, indicating that it not only surpasses other models in classification performance but also provides more accurate and reliable probabilistic predictions. GAM-MDR also utilizes graph autoencoders, however, it primarily relies on random path masking and lacks explicit biological guidance for feature extraction. In contrast, MPHGNN incorporates biologically meaningful metapaths to capture higher-order functional associations and potential biological mechanisms underlying drug resistance. Compared with contrastive learning frameworks such as AGCLNDA and NDSGCL, which focus on generating augmented views and integrating local–global neighbors, MPHGNN emphasizes the integration of domain knowledge through metapaths, which reduces dependence on purely data-driven augmentation strategies. However, DeepLDA relies on topological similarities in homogeneous networks and SubKNet extracts features from local subgraphs and global topology. Metapath-based method incorporates explicit biological prior knowledge, MPHGNN can capture semantically meaningful pathways beyond mere structural patterns and achieve more accurate and generalizable predictions in miRNA-drug resistance association.</p><table-wrap position="float" id="TB1" orientation="portrait"><label>Table 1</label><caption><p>Performance comparison of different methods.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Method</th><th align="left" rowspan="1" colspan="1">AUC</th><th align="left" rowspan="1" colspan="1">AUPR</th><th align="left" rowspan="1" colspan="1">ACC</th><th align="left" rowspan="1" colspan="1">F1</th><th align="left" rowspan="1" colspan="1">Precision</th><th align="left" rowspan="1" colspan="1">MCC</th><th align="left" rowspan="1" colspan="1">BS</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">GAMMDR<xref rid="tblfn1" ref-type="table-fn"><sup>a</sup></xref></td><td align="left" rowspan="1" colspan="1">0.9557</td><td align="left" rowspan="1" colspan="1">0.9150</td><td align="left" rowspan="1" colspan="1">0.8780</td><td align="left" rowspan="1" colspan="1">0.8350</td><td align="left" rowspan="1" colspan="1">0.7612</td><td align="left" rowspan="1" colspan="1">0.7489</td><td align="left" rowspan="1" colspan="1">0.2339</td></tr><tr><td align="left" rowspan="1" colspan="1">DeepLDA<xref rid="tblfn2" ref-type="table-fn"><sup>b</sup></xref></td><td align="left" rowspan="1" colspan="1">0.9311</td><td align="left" rowspan="1" colspan="1">0.8804</td><td align="left" rowspan="1" colspan="1">0.8813</td><td align="left" rowspan="1" colspan="1">0.8681</td><td align="left" rowspan="1" colspan="1">0.8640</td><td align="left" rowspan="1" colspan="1">0.7368</td><td align="left" rowspan="1" colspan="1">0.1083</td></tr><tr><td align="left" rowspan="1" colspan="1">AGCLNDA<xref rid="tblfn3" ref-type="table-fn"><sup>c</sup></xref></td><td align="left" rowspan="1" colspan="1">0.9170</td><td align="left" rowspan="1" colspan="1">0.8670</td><td align="left" rowspan="1" colspan="1">0.8398</td><td align="left" rowspan="1" colspan="1">0.7943</td><td align="left" rowspan="1" colspan="1">0.6944</td><td align="left" rowspan="1" colspan="1">0.6863</td><td align="left" rowspan="1" colspan="1">0.1471</td></tr><tr><td align="left" rowspan="1" colspan="1">NDSGCL<xref rid="tblfn4" ref-type="table-fn"><sup>d</sup></xref></td><td align="left" rowspan="1" colspan="1">0.8070</td><td align="left" rowspan="1" colspan="1">0.6732</td><td align="left" rowspan="1" colspan="1">0.7059</td><td align="left" rowspan="1" colspan="1">0.6580</td><td align="left" rowspan="1" colspan="1">0.5373</td><td align="left" rowspan="1" colspan="1">0.4563</td><td align="left" rowspan="1" colspan="1">0.2556</td></tr><tr><td align="left" rowspan="1" colspan="1">SubKNet<xref rid="tblfn5" ref-type="table-fn"><sup>e</sup></xref></td><td align="left" rowspan="1" colspan="1">0.9717</td><td align="left" rowspan="1" colspan="1">0.9341</td><td align="left" rowspan="1" colspan="1">0.8964</td><td align="left" rowspan="1" colspan="1">0.8329</td><td align="left" rowspan="1" colspan="1">
+<bold>0.9007</bold>
+</td><td align="left" rowspan="1" colspan="1">0.7630</td><td align="left" rowspan="1" colspan="1">0.0905</td></tr><tr><td align="left" rowspan="1" colspan="1">MPHGNN<xref rid="tblfn4" ref-type="table-fn"><sup>d</sup></xref></td><td align="left" rowspan="1" colspan="1">
+<bold>0.9780</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>0.9370</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>0.9394</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>0.9131</bold>
+</td><td align="left" rowspan="1" colspan="1">0.8780</td><td align="left" rowspan="1" colspan="1">
+<bold>0.8633</bold>
+</td><td align="left" rowspan="1" colspan="1">
+<bold>0.0511</bold>
+</td></tr></tbody></table><table-wrap-foot><p>Where <italic toggle="yes">k, r</italic>, <inline-formula><tex-math notation="LaTeX" id="ineq64"><?equation-image-name ineq64.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/73975112fc4a/ineq64.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\alpha$\end{document}</tex-math></inline-formula> and <inline-formula><tex-math notation="LaTeX" id="ineq65"><?equation-image-name ineq65.gif?><?equation-image-status READY?><?equation-image-md5 f5e0e8aa5fabbad67de69a5e03cc4170?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f5e0e8aa5fab/ineq65.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\beta$\end{document}</tex-math></inline-formula> denote the number of GNN layers, the training epochs, the learning rate and the batch size, respectively.</p><fn id="tblfn1"><p>
+<sup>a</sup>Results obtained by the proposed predictor GAMMDR with parameter <italic toggle="yes">k</italic> = 2, <italic toggle="yes">r</italic> = 100, <inline-formula><tex-math notation="LaTeX" id="ineq66"><?equation-image-name ineq66.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/73975112fc4a/ineq66.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\alpha$\end{document}</tex-math></inline-formula> = 0.001, <inline-formula><tex-math notation="LaTeX" id="ineq67"><?equation-image-name ineq67.gif?><?equation-image-status READY?><?equation-image-md5 f5e0e8aa5fabbad67de69a5e03cc4170?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f5e0e8aa5fab/ineq67.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\beta$\end{document}</tex-math></inline-formula> = 2<sup>16</sup>.</p></fn><fn id="tblfn2"><p>
+<sup>b</sup>Results obtained by the proposed predictor DeepLDA with parameter <italic toggle="yes">k</italic> = 3, <italic toggle="yes">r</italic> = 1000, <inline-formula><tex-math notation="LaTeX" id="ineq68"><?equation-image-name ineq68.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/73975112fc4a/ineq68.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\alpha$\end{document}</tex-math></inline-formula> = 0.001, <inline-formula><tex-math notation="LaTeX" id="ineq69"><?equation-image-name ineq69.gif?><?equation-image-status READY?><?equation-image-md5 f5e0e8aa5fabbad67de69a5e03cc4170?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f5e0e8aa5fab/ineq69.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\beta$\end{document}</tex-math></inline-formula> = Full batch.</p></fn><fn id="tblfn3"><p>
+<sup>c</sup>Results obtained by the proposed predictor AGCLNDA with parameter <italic toggle="yes">k</italic> = 3, <italic toggle="yes">r</italic> = 50, <inline-formula><tex-math notation="LaTeX" id="ineq70"><?equation-image-name ineq70.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/73975112fc4a/ineq70.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\alpha$\end{document}</tex-math></inline-formula> = 5<inline-formula><tex-math notation="LaTeX" id="ineq71"><?equation-image-name ineq71.gif?><?equation-image-status READY?><?equation-image-md5 db3c1d08ff041602ce5f54f1339fcae3?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/db3c1d08ff04/ineq71.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\times$\end{document}</tex-math></inline-formula>10<sup>−5</sup>, <inline-formula><tex-math notation="LaTeX" id="ineq72"><?equation-image-name ineq72.gif?><?equation-image-status READY?><?equation-image-md5 f5e0e8aa5fabbad67de69a5e03cc4170?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f5e0e8aa5fab/ineq72.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\beta$\end{document}</tex-math></inline-formula> = 1024.</p></fn><fn id="tblfn4"><p>
+<sup>d</sup>Results obtained by the proposed predictor MPHGNN and NDSGCL with parameter <italic toggle="yes">k</italic> = 3, <italic toggle="yes">r</italic> = 30, <inline-formula><tex-math notation="LaTeX" id="ineq73"><?equation-image-name ineq73.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/73975112fc4a/ineq73.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\alpha$\end{document}</tex-math></inline-formula> = 0.0001, <inline-formula><tex-math notation="LaTeX" id="ineq74"><?equation-image-name ineq74.gif?><?equation-image-status READY?><?equation-image-md5 f5e0e8aa5fabbad67de69a5e03cc4170?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f5e0e8aa5fab/ineq74.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\beta$\end{document}</tex-math></inline-formula> = 256.</p></fn><fn id="tblfn5"><p>
+<sup>e</sup>Results obtained by the proposed predictor SubKNet with parameter <italic toggle="yes">k</italic> = 1, <italic toggle="yes">r</italic> = 20, <inline-formula><tex-math notation="LaTeX" id="ineq75"><?equation-image-name ineq75.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/73975112fc4a/ineq75.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\alpha$\end{document}</tex-math></inline-formula> = 0.01,<inline-formula><tex-math notation="LaTeX" id="ineq76"><?equation-image-name ineq76.gif?><?equation-image-status READY?><?equation-image-md5 f5e0e8aa5fabbad67de69a5e03cc4170?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/f5e0e8aa5fab/ineq76.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\beta$\end{document}</tex-math></inline-formula> = 128.</p></fn></table-wrap-foot></table-wrap><fig position="float" id="f3" orientation="portrait"><label>Figure 3</label><caption><p>Performance comparison of different methods. ROC and PR curve of different methods for miRNA-drug resistance association prediction.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbag013f3.jpg"><?image-name bbag013f3.jpg?><?image-size 48894?><?image-md5 ad2d40547f87d6f856b63960b89d7614?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1240?><?image-original-width 3400?><?image-scaled-height 275?><?image-scaled-width 755?><?image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/ad2d40547f87/bbag013f3.jpg?><?thumb-name bbag013f3.gif?><?thumb-size 5207?><?thumb-md5 82a6186cec6618dbb5bebe8e7de0b951?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 73?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/82a6186cec66/bbag013f3.gif?><alt-text>Alt Text: ROC and precision–recall curves comparing the performance of multiple methods for miRNA–drug resistance association prediction, with curves plotted to show trade-offs between true positive rate and false positive rate, and between precision and recall.</alt-text></graphic></fig><p>Existing miRNA-drug databases are inherently incomplete, meaning that many true associations may remain unreported. In typical supervised learning settings, these unreported pairs are usually treated as negative samples, which can potentially lead to an overestimation of model performance. To evaluate the impact of this issue on model performance, we conducted a label noise robustness experiment. Specifically, we randomly converted a small proportion of unreported pairs into positive samples to simulate the presence of false negatives in real-world data. The proportion of pseudo-positive samples was set to 0.05, 0.10, 0.15, 0.20, and 0.25 relative to the number of true positive samples. The experimental results are presented in <xref rid="sup1" ref-type="supplementary-material">Supplementary Table S1</xref>.</p><p>It can be observed that when the noise level is low (Rate ≤ 0.1), the overall performance of all models remains relatively stable. However, as the noise ratio increases, most performance metrics of several models show a clear decline. For example, the AUC, ACC, and MCC of NDSGCL and AGCLNDA decrease significantly as the noise level increases, indicating that these models are more sensitive to synthetic negative samples. In contrast, GAM-MDR, DeepLDA, and SubKNet show smaller performance degradation, demonstrating a certain degree of noise robustness. However, as the noise level continues to increase, both GAM-MDR and SubKNet show a progressive downward trend across multiple evaluation metrics. Notably, MPHGNN consistently achieves better performance under all Rate settings, with its evaluation metrics remaining nearly unaffected by changes in noise proportion. This finding indicates that MPHGNN possesses strong robustness and generalization capability when handling noisy labels or potential false samples.</p></sec><sec id="sec25"><title>Ablation studies</title><p>The ablation studies were performed for exploring the contribution of each module in MPHGNN to miRNA-drug resistance association prediction. MPHGNN comprised six core modules, we compared MPHGNN with six baseline variant models, including those with attention mechanism removed (w/o Att), drug/miRNA/gene feature replaced by Xavier initialization (w/o Drug/Mi/Gene), graph autoencoder excluded (w/o GAE), and meta-module eliminated (w/o Meta). The experimental results are shown in <xref rid="f4" ref-type="fig">Figure 4</xref>, from which we can observe that the performance degradation across all metrics when individual module is removed, which confirms the indispensable role of each component in miRNA-drug resistance association prediction. The performance degradation of w/o Drug, w/o Mi, and w/o Gene confirms that drug structural fingerprints, miRNA expression profiles, and gene functional similarity collectively enable accurate association prediction by uncovering latent pharmacophore-mRNA binding compatibility, post-transcription regulation specificity and pathway-mediated interaction contexts. The inferior performance of w/o GAE and w/o Meta demonstrates the indispensable yet distinct roles of global-level graph learning for capturing network topological consistency and metapath-level learning for modeling multi-hop relationship patterns. The results of w/o Att demonstrate the attention mechanism enhances the capability to prioritize critical information through learned attention weights. The experimental results demonstrate that ablating any one core module leads to significant performance degradation.</p><fig position="float" id="f4" orientation="portrait"><label>Figure 4</label><caption><p>Results of ablation studies. Comparative performance metrics of ablated model variants evaluated on <inline-formula><tex-math notation="LaTeX" id="ineq77"><?equation-image-name ineq77.gif?><?equation-image-status READY?><?equation-image-md5 3c97400fa43e383c707a77bf62b12d6c?><?equation-image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/3c97400fa43e/ineq77.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{S}_{\mathrm{independent}}$\end{document}</tex-math></inline-formula>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbag013f4.jpg"><?image-name bbag013f4.jpg?><?image-size 78235?><?image-md5 aa38b79a472ccefb23e188f38754994c?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 2002?><?image-original-width 4000?><?image-scaled-height 400?><?image-scaled-width 800?><?image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/aa38b79a472c/bbag013f4.jpg?><?thumb-name bbag013f4.gif?><?thumb-size 5949?><?thumb-md5 42da4a04adfa568db31191e53b404a4b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 159?><?thumb-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/42da4a04adfa/bbag013f4.gif?><alt-text>Alt Text: Bar charts comparing the performance metrics of different ablated variants of the proposed model evaluated on the independent test dataset, illustrating the impact of removing or modifying individual model components.</alt-text></graphic></fig></sec><sec id="sec26"><title>Feature analysis</title><p>MPHGNN representation learning capacity is investigated by examining the separability of positive and negative samples across hierarchical representation spaces, so as to verify whether MPHGNN can convert initially unstructured biological features into discriminative embeddings. We employed t-SNE to visualize the embeddings of positive and negative sample pairs in a 3D projection space. As shown in <xref rid="f5" ref-type="fig">Figure 5</xref>, MPHGNN effectively separates positive and negative sample pairs into distinct clusters. In contrast, raw features and gene-associated features exhibit continuous and overlapping distributions. This result demonstrates that our proposed metapath-level and global-level learning framework significantly enhances discriminative capability between positive and negative samples.</p><fig position="float" id="f5" orientation="portrait"><label>Figure 5</label><caption><p>Feature analysis of MPHGNN. The visualization of: (i) raw features, (ii) gene-associated features, (iii) features extracted by MPHGNN.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbag013f5.jpg"><?image-name bbag013f5.jpg?><?image-size 54425?><?image-md5 5ed460f25e0e23b9dc2f3fae4434cb39?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1309?><?image-original-width 3800?><?image-scaled-height 262?><?image-scaled-width 760?><?image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/5ed460f25e0e/bbag013f5.jpg?><?thumb-name bbag013f5.gif?><?thumb-size 6963?><?thumb-md5 6b1ac93c38ebf38904250de06cccd77e?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 69?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/6b1ac93c38eb/bbag013f5.gif?><alt-text>Alt Text: Feature visualization plots illustrating three types of representations used in MPHGNN, including (i) raw input features, (ii) gene-associated features, and (iii) features extracted by the MPHGNN model, shown to highlight differences in feature distributions and structures.</alt-text></graphic></fig></sec><sec id="sec27"><title>Interpretable exploration of MPHGNN</title><p>To systematically investigate the interpretability of MPHGNN, we selected the highest-ranked miRNA-drug pair &lt;miR1290, Sevoflurane&gt; from <xref rid="TB2" ref-type="table">Table 2</xref> in <bold>Section 3.6</bold> and visualized one representative metapath instance, as shown in <xref rid="f6" ref-type="fig">Figure 6a</xref>. The representative metapath instance was selected from the highest-ranked metapaths for this target miRNA-drug pair. The top 20 ranked metapaths for each of the top 30 miRNA-drug pairs reported in <xref rid="TB2" ref-type="table">Table 2</xref> are provided in <xref rid="sup1" ref-type="supplementary-material">Supplementary Table S2</xref>. The score of each metapath is generated by the metapath-level predictor module of the MPHGNN. The miR1290 was upregulated and inhibited autophagy in melanoma. BECN1 is the direct functional effector of miR1290. Furthermore, POL promoted BECN1 expression though inhibition of miR1290, thus inducing melanoma-cell autophagy [<xref rid="ref36" ref-type="bibr">36</xref>]. GSK3B phosphorylates MCL1 to trigger axonal autophagy and degeneration; phosphorylated MCL1 is ubiquitinated by FBXW7 and degraded via the proteasome, thereby releasing BECLIN1 to initiate axonal autophagy [<xref rid="ref37" ref-type="bibr">37</xref>]. The data indicate that sevoflurane causes Tau phosphorylation, activates GSK3B, elevates IL-6, reduces PSD-95 in the hippocampus, and leads to cognitive deficits in young mice [<xref rid="ref38" ref-type="bibr">38</xref>]. In short, this metapath paradigm demonstrates how higher-order biological relationships can systematically explain drug response mechanisms.</p><table-wrap position="float" id="TB2" orientation="portrait"><label>Table 2</label><caption><p>Top 30 miRNA-drug resistance associations predicted by MPHGNN.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Rank</th><th align="left" rowspan="1" colspan="1">miRNA</th><th align="left" rowspan="1" colspan="1">Drug</th><th align="left" rowspan="1" colspan="1">Evidence (PMID)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">hsa-mir-1290</td><td align="left" rowspan="1" colspan="1">Sevoflurane</td><td align="left" rowspan="1" colspan="1">34479497</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">hsa-mir-138-5p</td><td align="left" rowspan="1" colspan="1">Phenytoin</td><td align="left" rowspan="1" colspan="1">31920517</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">hsa-mir-34a-5P</td><td align="left" rowspan="1" colspan="1">Lenalidomide</td><td align="left" rowspan="1" colspan="1">32220540</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">hsa-mir-143-3p</td><td align="left" rowspan="1" colspan="1">Quercetin</td><td align="left" rowspan="1" colspan="1">26349981</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">hsa-mir-520 g-3p</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="left" rowspan="1" colspan="1">hsa-mir-376c-3p</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="left" rowspan="1" colspan="1">hsa-mir-606</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="left" rowspan="1" colspan="1">hsa-mir-888-5p</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">hsa-mir-592</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">hsa-mir-517c-3p</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">11</td><td align="left" rowspan="1" colspan="1">hsa-mir-578</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">hsa-mir-412-3p</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">13</td><td align="left" rowspan="1" colspan="1">hsa-mir-487a-3p</td><td align="left" rowspan="1" colspan="1">Ruxolitinib</td><td align="left" rowspan="1" colspan="1">31941838</td></tr><tr><td align="left" rowspan="1" colspan="1">14</td><td align="left" rowspan="1" colspan="1">hsa-mir-601</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">15</td><td align="left" rowspan="1" colspan="1">hsa-mir-588</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">16</td><td align="left" rowspan="1" colspan="1">hsa-mir-27b-p</td><td align="left" rowspan="1" colspan="1">Ribavirin</td><td align="left" rowspan="1" colspan="1">20969775</td></tr><tr><td align="left" rowspan="1" colspan="1">17</td><td align="left" rowspan="1" colspan="1">hsa-mir-192-5p</td><td align="left" rowspan="1" colspan="1">Paroxetine</td><td align="left" rowspan="1" colspan="1">22909203</td></tr><tr><td align="left" rowspan="1" colspan="1">18</td><td align="left" rowspan="1" colspan="1">hsa-mir-563</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">19</td><td align="left" rowspan="1" colspan="1">hsa-mir-639</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">20</td><td align="left" rowspan="1" colspan="1">hsa-mir-143-3p</td><td align="left" rowspan="1" colspan="1">Cisplatin</td><td align="left" rowspan="1" colspan="1">25492481</td></tr><tr><td align="left" rowspan="1" colspan="1">21</td><td align="left" rowspan="1" colspan="1">has-mir-660-5p</td><td align="left" rowspan="1" colspan="1">Dasatinib</td><td align="left" rowspan="1" colspan="1">28533480</td></tr><tr><td align="left" rowspan="1" colspan="1">22</td><td align="left" rowspan="1" colspan="1">has-mir-382-5p</td><td align="left" rowspan="1" colspan="1">Bromocriptine</td><td align="left" rowspan="1" colspan="1">31582213</td></tr><tr><td align="left" rowspan="1" colspan="1">23</td><td align="left" rowspan="1" colspan="1">has-mir-204-5p</td><td align="left" rowspan="1" colspan="1">Cisplatin</td><td align="left" rowspan="1" colspan="1">22847808</td></tr><tr><td align="left" rowspan="1" colspan="1">24</td><td align="left" rowspan="1" colspan="1">has-mir-27a-3p</td><td align="left" rowspan="1" colspan="1">Sevoflurane</td><td align="left" rowspan="1" colspan="1">Unknown</td></tr><tr><td align="left" rowspan="1" colspan="1">25</td><td align="left" rowspan="1" colspan="1">hsa-mir-513a-3p</td><td align="left" rowspan="1" colspan="1">Cisplatin</td><td align="left" rowspan="1" colspan="1">27449101</td></tr><tr><td align="left" rowspan="1" colspan="1">26</td><td align="left" rowspan="1" colspan="1">hsa-mir-133a-3p</td><td align="left" rowspan="1" colspan="1">Bromocriptine</td><td align="left" rowspan="1" colspan="1">31582213</td></tr><tr><td align="left" rowspan="1" colspan="1">27</td><td align="left" rowspan="1" colspan="1">hsa-mir-191-5p</td><td align="left" rowspan="1" colspan="1">Vincristine</td><td align="left" rowspan="1" colspan="1">Unknown</td></tr><tr><td align="left" rowspan="1" colspan="1">28</td><td align="left" rowspan="1" colspan="1">hsa-mir-191-5p</td><td align="left" rowspan="1" colspan="1">Fulvestrant</td><td align="left" rowspan="1" colspan="1">29557813</td></tr><tr><td align="left" rowspan="1" colspan="1">29</td><td align="left" rowspan="1" colspan="1">hsa-mir-605-5p</td><td align="left" rowspan="1" colspan="1">Verapamil</td><td align="left" rowspan="1" colspan="1">19412672</td></tr><tr><td align="left" rowspan="1" colspan="1">30</td><td align="left" rowspan="1" colspan="1">hsa-mir-192-5p</td><td align="left" rowspan="1" colspan="1">Paclitaxel</td><td align="left" rowspan="1" colspan="1">34283053</td></tr></tbody></table></table-wrap><fig position="float" id="f6" orientation="portrait"><label>Figure 6</label><caption><p>Interpretable analysis. (a) Metapath instance (b)visualization of importance statistic.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="bbag013f6.jpg"><?image-name bbag013f6.jpg?><?image-size 38501?><?image-md5 62191ea02099d737688a729b5b6eaf2e?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1961?><?image-original-width 3800?><?image-scaled-height 392?><?image-scaled-width 760?><?image-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/62191ea02099/bbag013f6.jpg?><?thumb-name bbag013f6.gif?><?thumb-size 3660?><?thumb-md5 81dcdf7ca99567c87ec947dfd1a0c2ce?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 155?><?thumb-cloudpmc-urn urn:cdn:blobs/0c9d/12853127/81dcdf7ca995/bbag013f6.gif?><alt-text>Alt Text: Interpretable analysis visualizations of the MPHGNN model. Panel (a) shows a metapath instance connecting miRNA, gene, and drug nodes, and panel (b) presents a graphical visualization of importance statistics highlighting the relative contributions of different metapath components.</alt-text></graphic></fig><p>The heterogeneous graph network, as a powerful paradigm for prediction, can model the multi-typed biological entities and their complex interaction. To show the roles of key biological entities and dominant information pathways, we performed an interpretability analysis by introducing HeteroGNNExplainer [<xref rid="ref39" ref-type="bibr">39</xref>] on the constructed heterogeneous network. As shown in <xref rid="f6" ref-type="fig">Figure 6b</xref>, the node importance of miRNA dominates 49.1%, followed by drug and gene entities, which account for 40.3% and 10.5% respectively. At the edge level, miRNA-drug resistance associations represent 60.7% of relational importance, which significantly surpasses miRNA-gene and gene-drug connections. The predominant contribution of miRNA node aligns with their established roles as post-transcriptional regulators. Analysis of edge-type importance in the heterogeneous graph reveals that miRNA-drug edges have the largest contribution in the prediction task, underscoring their relevance to drug response mechanisms. At the same time, miRNA-gene and gene-drug edges also contribute meaningfully, reflecting the influence of indirect regulatory pathways. Therefore, metapath-level and heterogeneous biological networks may reveal mechanisms underlying miRNA-drug resistance associations.</p></sec><sec id="sec28"><title>Case study</title><p>To further validate the predictive accuracy of MPHGNN, the top 30 predicted miRNA-drug resistance associations are listed in <xref rid="TB2" ref-type="table">Table 2</xref>, indicating that the majority of them are supported by experimental literature. For simplicity, only one representative reference is provided for each finding. For instance, the association between hsa-mir-1290 and sevoflurane exhibits a resistant phenotype. Sevoflurane exerts its anti-glioma effects through upregulation of circRELN, which modulates glioma progression via the miR-1290/RORA signaling axis [<xref rid="ref38" ref-type="bibr">38</xref>]. Upregulation of miR-34a downregulates MARCKS protein levels, consequently reversing lenalidomide resistance in myeloma cells [<xref rid="ref40" ref-type="bibr">40</xref>]. MicroRNA-143 augments chemosensitivity of quercetin in gastric cancer cells by suppressing autophagy through direct targeting of GABARAPL1 [<xref rid="ref41" ref-type="bibr">41</xref>]. Moreover, in our heterogeneous network, this miRNA-drug pair is also connected through a biologically meaningful meta-path (hsa-mir-143-3p ⇔ AP2B1 ⇔ ACTB ⇔ Quercetin), indicating that miR-143 and Quercetin may interact via shared downstream regulatory pathways. Notably, two predicted miRNA and drug pairs lack experimental support and may indicate potential biologically relevant associations. In summary, MPHGNN can predict novel miRNA-drug resistance associations and provide experimentally testable miRNA candidates to study mechanism of drug therapy.</p></sec></sec><sec id="sec29"><title>Conclusion</title><p>The identification of miRNA-drug resistance associations holds significant importance in elucidating both pharmacological mechanisms and miRNA-mediated drug response. In this study, we introduce a novel computational framework designated as MPHGNN to predict miRNA-drug resistance associations. By integrating metapath generator, node aggregator, metapath embedding projector with attention mechanism and graph autoencoder, MPHGNN can effectively capture the higher-order semantic relationships. Experiment results show MPHGNN outperforms the state-of-the-art methods. Ablation validates the individual contributions of each core component. And the interpretability explorations uncover potential biological mechanisms underlying the predictions. Additionally, case studies show MPHGNN can effectively identify biologically relevant miRNA-drug resistance associations in real-world scenarios.</p><p>Although MPHGNN demonstrates promising results, further improvements are warranted: (i) MPHGNN relies on aggregated databases rather than context-specific or stratified data. Given the pronounced heterogeneity of tumors, its predictions are inherently probabilistic, making them well-suited for preliminary candidate screening, but not for context-specific or tumor-type-specific interpretation. Future work could incorporate tumor-type-specific data or stratify by clinical context, enabling more precise, context-aware predictions; (ii) drug resistance was treated as a binary outcome because most existing ncRNA-drug databases record resistance information in categorical form. However, drug resistance is inherently a continuous process, reflecting gradual changes in cellular tolerance to drugs. This binary simplification may overlook intermediate or dose-dependent resistance states, thereby providing only limited guidance for understanding drug response. Incorporating continuous drug response and multi-dose transcriptomic data could better capture the gradual, dose-dependent nature of resistance.</p><boxed-text id="box01" position="float" orientation="portrait"><label>Key Points</label><list list-type="bullet"><list-item><p>Aberrant expression of microRNAs (miRNAs) is closely linked to disease pathogenesis and therapeutic response. We propose MPHGNN, a heterogeneous graph convolutional network (GCN) for predicting miRNA-drug resistance associations.</p></list-item><list-item><p>MPHGNN integrates multimodal biological features within a miRNA-gene-drug heterogeneous network, and leverages dual metapath and global learning modules to capture both local patterns and global representations.</p></list-item><list-item><p>MPHGNN outperforms existing methods across multiple evaluation settings, and improves the discriminative power of association representations. Interpretability analyses further confirm that the heterogeneous network enhances predictive performance, while metapaths reveal underlying biological mechanisms.</p></list-item></list></boxed-text></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material id="sup1" position="float" content-type="local-data" orientation="portrait"><label>bbag013_Supplemental_Files</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bbag013_supplemental_files.zip" position="float" orientation="portrait"><?suppdata-name bbag013_supplemental_files.zip?><?suppdata-size 118618?><?suppdata-md5 546ad3183beeb57c114214eb981bd0af?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type zip?><?suppdata-cloudpmc-urn urn:app:0c9d/12853127/546ad3183bee/bbag013_supplemental_files.zip?></media></supplementary-material></sec></body><back><ack id="bbag013-ack"><title>Acknowledgements</title><p>We are very much indebted to the three anonymous reviewers, whose constructive comments are very helpful for enhancing the quality of this paper.</p></ack><sec sec-type="data-availability" id="sec32"><title>Data availability</title><p>The dataset and source code are freely available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/Gtaizu/MPHGNN" ext-link-type="uri">https://github.com/Gtaizu/MPHGNN</ext-link>.</p></sec><sec id="sec33"><title>Funding</title><p>This work was supported by the National Natural Science Foundation of China (No. 62302359, 62302378, 62377032, 62477028), the Entrepreneurship Talent Project of Qin Chuang Yuan under Grant (No. QCYRCXM2023–115), and the Fundamental Research Funds for the Central Universities (ZYTS25080, ZYTS25083, GK202505029).</p></sec><ref-list id="bib1"><title>References</title><ref id="ref1"><label>1.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Bray</surname>  <given-names>F</given-names></string-name>, <string-name name-style="western"><surname>Laversanne</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Weiderpass</surname>  <given-names>E</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>The ever-increasing importance of cancer as a leading cause of premature death worldwide</article-title>. <source>Cancer</source>  <year>2021</year>;<volume>127</volume>:<fpage>3029</fpage>–<lpage>30</lpage>. <pub-id pub-id-type="doi">10.1002/cncr.33587</pub-id>.<pub-id pub-id-type="pmid">34086348</pub-id>
+</mixed-citation></ref><ref id="ref2"><label>2.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Garraway</surname>  <given-names>LA</given-names></string-name>, <string-name name-style="western"><surname>Janne</surname>  <given-names>PA</given-names></string-name></person-group>. <article-title>Circumventing cancer drug resistance in the era of personalized medicine</article-title>. <source>Cancer Discov</source>  <year>2012</year>;<volume>2</volume>:<fpage>214</fpage>–<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1158/2159-8290.CD-12-0012</pub-id>.<pub-id pub-id-type="pmid">22585993</pub-id>
+</mixed-citation></ref><ref id="ref3"><label>3.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Cai</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Yu</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Hu</surname>  <given-names>S</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>A brief review on the mechanisms of miRNA regulation</article-title>. <source>Genomics Proteomics Bioinformatics</source>  <year>2009</year>;<volume>7</volume>:<fpage>147</fpage>–<lpage>54</lpage>. <pub-id pub-id-type="doi">10.1016/S1672-0229(08)60044-3</pub-id>.<pub-id pub-id-type="pmid">20172487</pub-id>
+<pub-id pub-id-type="pmcid">PMC5054406</pub-id></mixed-citation></ref><ref id="ref4"><label>4.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Si</surname>  <given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Shen</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Zheng</surname>  <given-names>H</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>The role and mechanisms of action of microRNAs in cancer drug resistance</article-title>. <source>Clin Epigenetics</source>  <year>2019</year>;<volume>11</volume>:<fpage>25</fpage>. <pub-id pub-id-type="doi">10.1186/s13148-018-0587-8</pub-id>.<pub-id pub-id-type="pmid">30744689</pub-id>
+<pub-id pub-id-type="pmcid">PMC6371621</pub-id></mixed-citation></ref><ref id="ref5"><label>5.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wu</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Xu</surname>  <given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Yang</surname>  <given-names>Y</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>miRNA-93-5p promotes gemcitabine resistance in pancreatic cancer cells by targeting the PTEN-mediated PI3K/Akt Signaling pathway</article-title>. <source>Ann Clin Lab Sci</source>  <year>2021</year>;<volume>51</volume>:<fpage>310</fpage>–<lpage>20</lpage>.<pub-id pub-id-type="pmid">34162560</pub-id>
+</mixed-citation></ref><ref id="ref6"><label>6.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ishida</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Selaru</surname>  <given-names>FM</given-names></string-name></person-group>. <article-title>miRNA-based therapeutic strategies</article-title>. <source>Curr Anesthesiol Rep</source>  <year>2013</year>;<volume>1</volume>:<fpage>63</fpage>–<lpage>70</lpage>. <pub-id pub-id-type="doi">10.1007/s40139-012-0004-5</pub-id>.<pub-id pub-id-type="pmid">23524956</pub-id>
+<pub-id pub-id-type="pmcid">PMC3601800</pub-id></mixed-citation></ref><ref id="ref7"><label>7.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Yin</surname>  <given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Wang</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Qiao</surname>  <given-names>S</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>DETHACDA: a dual-view edge and topology hybrid attention model for CircRNA-disease associations prediction</article-title>. <source>IEEE J Biomed Health Inform</source>  <year>2024</year>;<volume>28</volume>:<fpage>4421</fpage>–<lpage>31</lpage>. <pub-id pub-id-type="doi">10.1109/JBHI.2023.3284851</pub-id>.<pub-id pub-id-type="pmid">37307176</pub-id>
+</mixed-citation></ref><ref id="ref8"><label>8.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wei</surname>  <given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Hou</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>  <given-names>Y</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>iPiDA-LGE: a local and global graph ensemble learning framework for identifying piRNA-disease associations</article-title>. <source>BMC Biol</source>  <year>2025</year>;<volume>23</volume>:<fpage>119</fpage>. <pub-id pub-id-type="doi">10.1186/s12915-025-02221-y</pub-id>.<pub-id pub-id-type="pmid">40346532</pub-id>
+<pub-id pub-id-type="pmcid">PMC12065364</pub-id></mixed-citation></ref><ref id="ref9"><label>9.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Huang</surname>  <given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Sheng</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Gao</surname>  <given-names>L</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Self-supervised contrastive learning on attribute and topology graphs for predicting relationships among lncRNAs, miRNAs and diseases</article-title>. <source>IEEE J Biomed Health Inform</source>  <year>2025</year>;<volume>29</volume>:<fpage>657</fpage>–<lpage>68</lpage>. <pub-id pub-id-type="doi">10.1109/JBHI.2024.3467101</pub-id>.<pub-id pub-id-type="pmid">39316476</pub-id>
+</mixed-citation></ref><ref id="ref10"><label>10.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lei</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Lei</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Chen</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Drug repositioning based on deep sparse autoencoder and drug-disease similarity</article-title>. <source>Interdiscip Sci</source>  <year>2024</year>;<volume>16</volume>:<fpage>160</fpage>–<lpage>75</lpage>. <pub-id pub-id-type="doi">10.1007/s12539-023-00593-9</pub-id>.<pub-id pub-id-type="pmid">38103130</pub-id>
+</mixed-citation></ref><ref id="ref11"><label>11.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Song</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Wei</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Predicting potential drug-disease associations based on hypergraph learning with subgraph matching</article-title>. <source>Interdiscip Sci</source>  <year>2023</year>;<volume>15</volume>:<fpage>249</fpage>–<lpage>61</lpage>. <pub-id pub-id-type="doi">10.1007/s12539-023-00556-0</pub-id>.<pub-id pub-id-type="pmid">36906712</pub-id>
+</mixed-citation></ref><ref id="ref12"><label>12.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>  <given-names>D</given-names></string-name>, <string-name name-style="western"><surname>Li</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Zhang</surname>  <given-names>L</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>HGNNLDA: predicting lncRNA-drug sensitivity associations via a dual channel hypergraph neural network</article-title>. <source>IEEE/ACM Trans Comput Biol Bioinform</source>  <year>2023</year>;<volume>20</volume>:<fpage>3547</fpage>–<lpage>55</lpage>. <pub-id pub-id-type="doi">10.1109/TCBB.2023.3302468</pub-id>.<pub-id pub-id-type="pmid">37549089</pub-id>
+</mixed-citation></ref><ref id="ref13"><label>13.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>  <given-names>Y</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>``Integrative graph-based framework for predicting circRNA drug resistance using disease contextualization and deep learning,''</article-title>  <italic toggle="yes">IEEE J Biomed Health Inform</italic> 2025;<volume>29</volume>:7932–7944.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1109/JBHI.2024.3457271</pub-id><pub-id pub-id-type="pmid">39255076</pub-id></mixed-citation></ref><ref id="ref14"><label>14.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zheng</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Qian</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>He</surname>  <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Graph neural network with self-supervised learning for noncoding RNA-drug resistance association prediction</article-title>. <source>J Chem Inf Model</source>  <year>2022</year>;<volume>62</volume>:<fpage>3676</fpage>–<lpage>84</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.2c00367</pub-id>.<pub-id pub-id-type="pmid">35838124</pub-id>
+</mixed-citation></ref><ref id="ref15"><label>15.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Wang</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>  <given-names>L</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Subgraph-aware graph kernel neural network for link prediction in biological networks</article-title>. <source>IEEE J Biomed Health Inform</source>  <year>2024</year>;<volume>28</volume>:<fpage>4373</fpage>–<lpage>81</lpage>. <pub-id pub-id-type="doi">10.1109/JBHI.2024.3390092</pub-id>.<pub-id pub-id-type="pmid">38630566</pub-id>
+</mixed-citation></ref><ref id="ref16"><label>16.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhou</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>du</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>Jiang</surname>  <given-names>X</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>GAM-MDR: probing miRNA–drug resistance using a graph autoencoder based on random path masking</article-title>. <source>Brief Funct Genomics</source>  <year>2024</year>;<volume>23</volume>:<fpage>475</fpage>–<lpage>83</lpage>. <pub-id pub-id-type="doi">10.1093/bfgp/elae005</pub-id>.<pub-id pub-id-type="pmid">38391194</pub-id>
+</mixed-citation></ref><ref id="ref17"><label>17.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>Dai</surname>  <given-names>Q</given-names></string-name>, <string-name name-style="western"><surname>Yu</surname>  <given-names>X</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Predicting circRNA-drug resistance associations based on a multimodal graph representation learning framework</article-title>. <source>IEEE J Biomed Health Inform</source>  <year>2025</year>;<volume>29</volume>:<fpage>1838</fpage>–<lpage>48</lpage>. <pub-id pub-id-type="doi">10.1109/JBHI.2023.3299423</pub-id>.<pub-id pub-id-type="pmid">37498762</pub-id>
+</mixed-citation></ref><ref id="ref18"><label>18.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Yuan</surname>  <given-names>YN</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>  <given-names>JH</given-names></string-name>, <string-name name-style="western"><surname>Pan</surname>  <given-names>XH</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>"Heterogenous biological network multi-task learning model for ncRNA-disease-drug association prediction," (in English)</article-title>. <source>Knowledge-Based Systems</source>  <year>2024</year>;<volume>300</volume>:<fpage>112222</fpage>.</mixed-citation></ref><ref id="ref19"><label>19.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sheng</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Gao</surname>  <given-names>L</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Deep-learning-based integration of sequence and structure information for efficiently predicting miRNA-drug associations</article-title>. <source>J Chem Inf Model</source>  <year>2025</year>;<volume>65</volume>:<fpage>5317</fpage>–<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.5c00038</pub-id>.<pub-id pub-id-type="pmid">40380921</pub-id>
+</mixed-citation></ref><ref id="ref20"><label>20.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gao</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Shang</surname>  <given-names>X</given-names></string-name></person-group>. <article-title>Identification of associations between lncRNA and drug resistance based on deep learning and attention mechanism</article-title>. <source>Front Microbiol</source>  <year>2023</year>;<volume>14</volume>:<fpage>1147778</fpage>.<pub-id pub-id-type="pmid">37180267</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmicb.2023.1147778</pub-id><pub-id pub-id-type="pmcid">PMC10169643</pub-id></mixed-citation></ref><ref id="ref21"><label>21.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hu</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Jiang</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Deng</surname>  <given-names>L</given-names></string-name></person-group>. <article-title>Exploring ncRNA-drug sensitivity associations via graph contrastive learning</article-title>. <source>IEEE/ACM Trans Comput Biol Bioinform</source>  <year>2024</year>;<volume>21</volume>:<fpage>1380</fpage>–<lpage>9</lpage>. <pub-id pub-id-type="doi">10.1109/TCBB.2024.3385423</pub-id>.<pub-id pub-id-type="pmid">38578855</pub-id>
+</mixed-citation></ref><ref id="ref22"><label>22.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Fan</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Zhang</surname>  <given-names>C</given-names></string-name>, <string-name name-style="western"><surname>Hu</surname>  <given-names>X</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>AGCLNDA: enhancing the prediction of ncRNA-drug resistance association using adaptive graph contrastive learning</article-title>. <source>IEEE J Biomed Health Inform</source>  <year>2025</year>;<volume>29</volume>:<fpage>4524</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1109/JBHI.2025.3531112</pub-id>.<pub-id pub-id-type="pmid">40031186</pub-id>
+</mixed-citation></ref><ref id="ref23"><label>23.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Fabian</surname>  <given-names>MR</given-names></string-name>, <string-name name-style="western"><surname>Sonenberg</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Filipowicz</surname>  <given-names>W</given-names></string-name></person-group>. <article-title>Regulation of mRNA translation and stability by microRNAs</article-title>. <source>Annu Rev Biochem</source>  <year>2010</year>;<volume>79</volume>:<fpage>351</fpage>–<lpage>79</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-biochem-060308-103103</pub-id>.<pub-id pub-id-type="pmid">20533884</pub-id>
+</mixed-citation></ref><ref id="ref24"><label>24.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Fu</surname>  <given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Bi</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Wu</surname>  <given-names>Y</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Structure-based tetravalent Zanamivir with potent inhibitory activity against drug-resistant influenza viruses</article-title>. <source>J Med Chem</source>  <year>2016</year>;<volume>59</volume>:<fpage>6303</fpage>–<lpage>12</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.6b00537</pub-id>.<pub-id pub-id-type="pmid">27341624</pub-id>
+</mixed-citation></ref><ref id="ref25"><label>25.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Chen</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Lei</surname>  <given-names>X</given-names></string-name></person-group>. <article-title>Metapath aggregated graph neural network and tripartite heterogeneous networks for microbe-disease prediction</article-title>. <source>Front Microbiol</source>  <year>2022</year>;<volume>13</volume>:<fpage>919380</fpage>.<pub-id pub-id-type="pmid">35711758</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmicb.2022.919380</pub-id><pub-id pub-id-type="pmcid">PMC9194683</pub-id></mixed-citation></ref><ref id="ref26"><label>26.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Cai</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Xu</surname>  <given-names>S</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Metapath-aggregated heterogeneous graph neural network for drug-target interaction prediction</article-title>. <source>Brief Bioinform</source>  <year>2023</year>;<volume>24</volume>:<fpage>bbac578</fpage>. <pub-id pub-id-type="doi">10.1093/bib/bbac578</pub-id>.<pub-id pub-id-type="pmid">36592060</pub-id>
+</mixed-citation></ref><ref id="ref27"><label>27.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhang</surname>  <given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Wang</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>Wang</surname>  <given-names>X</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>MHTAN-DTI: Metapath-based hierarchical transformer and attention network for drug-target interaction prediction</article-title>. <source>Brief Bioinform</source>  <year>2023</year>;<volume>24</volume>:bbad079. <pub-id pub-id-type="doi">10.1093/bib/bbad079</pub-id>.<pub-id pub-id-type="pmid">36892155</pub-id></mixed-citation></ref><ref id="ref28"><label>28.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Cao</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Zhou</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Hou</surname>  <given-names>F</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>ncRNADrug: a database for validated and predicted ncRNAs associated with drug resistance and targeted by drugs</article-title>. <source>Nucleic Acids Res</source>  <year>2024</year>;<volume>52</volume>:<fpage>D1393</fpage>–<lpage>9</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkad1042</pub-id>.<pub-id pub-id-type="pmid">37953323</pub-id>
+<pub-id pub-id-type="pmcid">PMC10767907</pub-id></mixed-citation></ref><ref id="ref29"><label>29.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Knox</surname>  <given-names>C</given-names></string-name>, <string-name name-style="western"><surname>Wilson</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Klinger</surname>  <given-names>CM</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>DrugBank 6.0: the DrugBank knowledgebase for 2024</article-title>. <source>Nucleic Acids Res</source>  <year>2024</year>;<volume>52</volume>:<fpage>D1265</fpage>–<lpage>75</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkad976</pub-id>.<pub-id pub-id-type="pmid">37953279</pub-id>
+<pub-id pub-id-type="pmcid">PMC10767804</pub-id></mixed-citation></ref><ref id="ref30"><label>30.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>  <given-names>JH</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Zhou</surname>  <given-names>H</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>starBase v2.0: decoding miRNA-ceRNA, miRNA-ncRNA and protein-RNA interaction networks from large-scale CLIP-Seq data</article-title>. <source>Nucleic Acids Res</source>  <year>2014</year>;<volume>42</volume>:<fpage>D92</fpage>–<lpage>7</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkt1248</pub-id>.<pub-id pub-id-type="pmid">24297251</pub-id>
+<pub-id pub-id-type="pmcid">PMC3964941</pub-id></mixed-citation></ref><ref id="ref31"><label>31.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kim</surname>  <given-names>CY</given-names></string-name>, <string-name name-style="western"><surname>Baek</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Cha</surname>  <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>HumanNet v3: an improved database of human gene networks for disease research</article-title>. <source>Nucleic Acids Res</source>  <year>2022</year>;<volume>50</volume>:<fpage>D632</fpage>–<lpage>9</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkab1048</pub-id>.<pub-id pub-id-type="pmid">34747468</pub-id>
+<pub-id pub-id-type="pmcid">PMC8728227</pub-id></mixed-citation></ref><ref id="ref32"><label>32.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Nusinow</surname>  <given-names>DP</given-names></string-name>, <string-name name-style="western"><surname>Szpyt</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Ghandi</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Quantitative proteomics of the cancer cell line Encyclopedia</article-title>. <source>Cell</source>  <year>2020</year>;<volume>180</volume>:<fpage>387</fpage>–<lpage>402.e16</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2019.12.023</pub-id>.<pub-id pub-id-type="pmid">31978347</pub-id>
+<pub-id pub-id-type="pmcid">PMC7339254</pub-id></mixed-citation></ref><ref id="ref33"><label>33.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kim</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Chen</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Cheng</surname>  <given-names>T</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>PubChem 2025 update</article-title>. <source>Nucleic Acids Res</source>  <year>2025</year>;<volume>53</volume>:<fpage>D1516</fpage>–<lpage>25</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkae1059</pub-id>.<pub-id pub-id-type="pmid">39558165</pub-id>
+<pub-id pub-id-type="pmcid">PMC11701573</pub-id></mixed-citation></ref><ref id="ref34"><label>34.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Singh</surname>  <given-names>R</given-names></string-name>. <etal>et al.</etal></person-group> ChemBERTa-3: an open source training framework for chemical foundation models. <source>ChemRxiv</source>, 2025. <pub-id pub-id-type="doi">10.26434/chemrxiv-2025-4glrl-v2</pub-id> [Preprint].</mixed-citation></ref><ref id="ref35"><label>35.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Veličković</surname>  <given-names>P</given-names></string-name>, <string-name name-style="western"><surname>Cucurull</surname>  <given-names>G</given-names></string-name>, <string-name name-style="western"><surname>Casanova</surname>  <given-names>A</given-names></string-name>. <etal>et al.</etal></person-group> Graph attention networks. arXiv preprint arXiv:1710.10903, 2018. Available: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://arxiv.org/abs/1710.10903" ext-link-type="uri">https://arxiv.org/abs/1710.10903</ext-link>.</mixed-citation></ref><ref id="ref36"><label>36.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Luan</surname>  <given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Qian</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Ni</surname>  <given-names>X</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Polygonatum odoratum lectin promotes BECN1 expression and induces autophagy in malignant melanoma by regulation of miR1290</article-title>. <source>Onco Targets Ther</source>  <year>2017</year>;<volume>10</volume>:<fpage>4569</fpage>–<lpage>77</lpage>. <pub-id pub-id-type="doi">10.2147/OTT.S147406</pub-id>.<pub-id pub-id-type="pmid">29066911</pub-id>
+<pub-id pub-id-type="pmcid">PMC5604572</pub-id></mixed-citation></ref><ref id="ref37"><label>37.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wakatsuki</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Tokunaga</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Shibata</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>GSK3B-mediated phosphorylation of MCL1 regulates axonal autophagy to promote Wallerian degeneration</article-title>. <source>J Cell Biol</source>  <year>2017</year>;<volume>216</volume>:<fpage>477</fpage>–<lpage>93</lpage>. <pub-id pub-id-type="doi">10.1083/jcb.201606020</pub-id>.<pub-id pub-id-type="pmid">28053206</pub-id>
+<pub-id pub-id-type="pmcid">PMC5294778</pub-id></mixed-citation></ref><ref id="ref38"><label>38.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kang</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Li</surname>  <given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Zhang</surname>  <given-names>Z</given-names></string-name></person-group>. <article-title>Sevoflurane blocks glioma malignant development by upregulating circRELN through circRELN-mediated miR-1290/RORA axis</article-title>. <source>BMC Anesthesiol</source>  <year>2021</year>;<volume>21</volume>:<fpage>213</fpage>. <pub-id pub-id-type="doi">10.1186/s12871-021-01427-1</pub-id>.<pub-id pub-id-type="pmid">34479497</pub-id>
+<pub-id pub-id-type="pmcid">PMC8414757</pub-id></mixed-citation></ref><ref id="ref39"><label>39.</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>  <given-names>MY</given-names></string-name>
+</person-group>. Deep graph library: towards efficient and scalable deep learning on graphs. arXiv preprint arXiv:1909.01315, 2020. Available: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://arxiv.org/abs/1909.01315" ext-link-type="uri">https://arxiv.org/abs/1909.01315</ext-link>.</mixed-citation></ref><ref id="ref40"><label>40.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhang</surname>  <given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Rastgoo</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Wu</surname>  <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>MARCKS inhibition cooperates with autophagy antagonists to potentiate the effect of standard therapy against drug-resistant multiple myeloma</article-title>. <source>Cancer Lett</source>  <year>2020</year>;<volume>480</volume>:<fpage>29</fpage>–<lpage>38</lpage>. <pub-id pub-id-type="doi">10.1016/j.canlet.2020.03.020</pub-id>.<pub-id pub-id-type="pmid">32220540</pub-id>
+</mixed-citation></ref><ref id="ref41"><label>41.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Du</surname>  <given-names>F</given-names></string-name>, <string-name name-style="western"><surname>Feng</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Fang</surname>  <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>MicroRNA-143 enhances chemosensitivity of quercetin through autophagy inhibition via target GABARAPL1 in gastric cancer cells</article-title>. <source>Biomed Pharmacother</source>  <year>2015</year>;<volume>74</volume>:<fpage>169</fpage>–<lpage>77</lpage>. <pub-id pub-id-type="doi">10.1016/j.biopha.2015.08.005</pub-id>.<pub-id pub-id-type="pmid">26349981</pub-id>
+</mixed-citation></ref></ref-list></back></article>
